@@ -8717,6 +8717,216 @@
       ],
       "rank_location": "FLAG",
       "rank_deadline": "2026-12-16"
+    },
+    "https://www.linkedin.com/jobs/view/4494395228": {
+      "title": "Senior Backend Engineer, Core Platform",
+      "company": "Bond Sports",
+      "location": "Tel Aviv-Yafo, Israel",
+      "url": "https://www.linkedin.com/jobs/view/4494395228",
+      "first_seen": "2026-11-29",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/sde-2-backend-at-baazi-games-4490411257": {
+      "title": "SDE-2 (Backend)",
+      "company": "Baazi Games",
+      "location": "Delhi, India",
+      "url": "https://in.linkedin.com/jobs/view/sde-2-backend-at-baazi-games-4490411257",
+      "first_seen": "2026-11-29",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://br.linkedin.com/jobs/view/senior-backend-nodejs-engineer-remote-brazil-at-kake-4490829022": {
+      "title": "Senior Backend (NodeJS) Engineer - Remote (Global, EST hours)",
+      "company": "Kake",
+      "location": "Remote (Global, EST hours)",
+      "url": "https://br.linkedin.com/jobs/view/senior-backend-nodejs-engineer-remote-brazil-at-kake-4490829022",
+      "first_seen": "2026-11-29",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://freehire.me/jobs/node-js-backend-developer-blockmaze-finvasia-career-zjk4ylpa": {
+      "title": "Node.js Backend Developer - Blockmaze",
+      "company": "FINVASIA CAREER",
+      "location": "Jaipur, Rajasthan, India",
+      "url": "https://freehire.me/jobs/node-js-backend-developer-blockmaze-finvasia-career-zjk4ylpa",
+      "first_seen": "2026-11-29",
+      "fit": "high",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://www.adzuna.com/details/5971942455?utm_medium=api&utm_source=freehire.me": {
+      "title": "Node.js Backend Developer",
+      "company": "Bright Vision Technologies",
+      "location": "Frisco, TX (Remote, US W2 only)",
+      "url": "https://www.adzuna.com/details/5971942455?utm_medium=api&utm_source=freehire.me",
+      "first_seen": "2026-11-29",
+      "fit": "high",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://www.linkedin.com/jobs/view/4488996014/?utm_source=freehire.me": {
+      "title": "Node.js Backend Engineer | 100% Remote | Full-Time W2 | No C2C",
+      "company": "Redolent, Inc",
+      "location": "California, United States (Remote, US W2 only)",
+      "url": "https://www.linkedin.com/jobs/view/4488996014/?utm_source=freehire.me",
+      "first_seen": "2026-11-29",
+      "fit": "high",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://it.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-at-jobgether-4495031381": {
+      "title": "Senior Back-end Engineer - Typescript/NodeJS (posted identically for Italy & Germany)",
+      "company": "Jobgether (on behalf of partner company)",
+      "location": "Remote within Europe (Italy / Germany listings)",
+      "url": "https://it.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-at-jobgether-4495031381",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.naukri.com/job-listings-node-js-backend-developer-infinite-gurugram-bengaluru-3-to-6-years-181126036510?utm_source=freehire.me": {
+      "title": "Node Js Backend Developer",
+      "company": "Infinite",
+      "location": "Gurugram; Bengaluru, India (hybrid)",
+      "url": "https://www.naukri.com/job-listings-node-js-backend-developer-infinite-gurugram-bengaluru-3-to-6-years-181126036510?utm_source=freehire.me",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://uk.whatjobs.com/pub_api__cpl__634307067__7082?utm_campaign=publisher&utm_medium=api&geoID=328&utm_source=freehire.me": {
+      "title": "Node.js Backend Engineer (Hybrid) – AWS, Serverless & TypeScript",
+      "company": "Opus RS",
+      "location": "Newcastle upon Tyne, United Kingdom (hybrid)",
+      "url": "https://uk.whatjobs.com/pub_api__cpl__634307067__7082?utm_campaign=publisher&utm_medium=api&geoID=328&utm_source=freehire.me",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://freehire.me/jobs/node-js-backend-developer-brandsmashers-tech-l74loygk": {
+      "title": "Node.js Backend Developer",
+      "company": "Brandsmashers Tech",
+      "location": "Bhopal, Madhya Pradesh, India",
+      "url": "https://freehire.me/jobs/node-js-backend-developer-brandsmashers-tech-l74loygk",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://jobnet.dk/job/392c44e8-a8a1-4a23-90c3-515f1e351290": {
+      "title": "Senior Backend Software Engineer (posted twice: also \"Software Engineer - Platform\")",
+      "company": "Trackunit",
+      "location": "Denmark",
+      "url": "https://jobnet.dk/job/392c44e8-a8a1-4a23-90c3-515f1e351290",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "jobnet-search"
+    },
+    "https://jobnet.dk/job/b071858d-49ab-4b6b-b343-6c4f1e4356e0": {
+      "title": "Senior Backend Engineer",
+      "company": "Relesys",
+      "location": "Denmark",
+      "url": "https://jobnet.dk/job/b071858d-49ab-4b6b-b343-6c4f1e4356e0",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "jobnet-search"
+    },
+    "https://jobnet.dk/job/bedd2b59-5f7d-4776-8f00-0dfc53ace3c4": {
+      "title": "Senior Backend Engineer",
+      "company": "Spirii",
+      "location": "Denmark",
+      "url": "https://jobnet.dk/job/bedd2b59-5f7d-4776-8f00-0dfc53ace3c4",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "jobnet-search"
+    },
+    "https://es.whatjobs.com/pub_api__cpl__370751878__7107?utm_campaign=publisher&utm_medium=api&geoID=5046&utm_source=freehire.me": {
+      "title": "Node.js Backend Engineer - REST APIs & Real-Time Data",
+      "company": "Actimo",
+      "location": "Barcelona, Spain",
+      "url": "https://es.whatjobs.com/pub_api__cpl__370751878__7107?utm_campaign=publisher&utm_medium=api&geoID=5046&utm_source=freehire.me",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://www.jobleads.com/it/job/node-js-backend-engineer-microservices-rest-hybrid-remote--bardi--e852ccab64fa40151cd9498e4c6809ae7?utm_source=freehire.me": {
+      "title": "Node.js Backend Engineer - Microservices & REST (Hybrid/Remote)",
+      "company": "People Lab",
+      "location": "Bardi, Italy (hybrid/full-remote)",
+      "url": "https://www.jobleads.com/it/job/node-js-backend-engineer-microservices-rest-hybrid-remote--bardi--e852ccab64fa40151cd9498e4c6809ae7?utm_source=freehire.me",
+      "first_seen": "2026-11-29",
+      "fit": "medium",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://www.jobindex.dk/jobannonce/r14125662": {
+      "title": "Lead Backend Engineer",
+      "company": "KeyAffiliates.com",
+      "location": "København, Denmark",
+      "url": "https://www.jobindex.dk/jobannonce/r14125662",
+      "first_seen": "2026-11-29",
+      "fit": "low",
+      "status": "new",
+      "portal": "jobindex-search"
+    },
+    "https://jobdanmark.dk/job/senior-software-engineer": {
+      "title": "Senior Software Engineer",
+      "company": "Asgaard Recruitment ApS",
+      "location": "Nørresundby, Denmark",
+      "url": "https://jobdanmark.dk/job/senior-software-engineer",
+      "first_seen": "2026-11-29",
+      "fit": "low",
+      "status": "new",
+      "portal": "jobdanmark-search"
+    },
+    "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202": {
+      "title": "Senior Software Developer",
+      "company": "Loopio Inc.",
+      "location": "Toronto, Canada",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
+      "first_seen": "2026-11-29",
+      "fit": "low",
+      "status": "new",
+      "portal": "remoteok-search"
+    },
+    "https://freehire.me/jobs/node-js-backend-engineer-scale-saas-devops-onsite-moonlabor-2gqpcg2v": {
+      "title": "Node.js Backend Engineer — Scale SaaS & DevOps (Onsite)",
+      "company": "MoonLabor",
+      "location": "Rawalpindi, Pakistan (onsite)",
+      "url": "https://freehire.me/jobs/node-js-backend-engineer-scale-saas-devops-onsite-moonlabor-2gqpcg2v",
+      "first_seen": "2026-11-29",
+      "fit": "low",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://freehire.me/jobs/node-js-backend-engineering-senior-shashwath-solution-vra23afa": {
+      "title": "Node JS Backend Engineering - Senior",
+      "company": "Shashwath Solution",
+      "location": "Noida, Uttar Pradesh, India (onsite)",
+      "url": "https://freehire.me/jobs/node-js-backend-engineering-senior-shashwath-solution-vra23afa",
+      "first_seen": "2026-11-29",
+      "fit": "low",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://www.linkedin.com/jobs/view/4491500085/?utm_source=freehire.me": {
+      "title": "Node.js Backend Developer",
+      "company": "AiLogic Neural Network Pvt Ltd",
+      "location": "Hyderabad, Telangana, India (onsite)",
+      "url": "https://www.linkedin.com/jobs/view/4491500085/?utm_source=freehire.me",
+      "first_seen": "2026-11-29",
+      "fit": "low",
+      "status": "new",
+      "portal": "freehire-search"
     }
   }
 }
