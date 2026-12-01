@@ -7761,8 +7761,9 @@
       "url": "https://en-sg.whatjobs.com/pub_api__cpl__93582364__7119?utm_campaign=publisher&utm_medium=api&geoID=1&utm_source=freehire.me",
       "first_seen": "2026-11-09",
       "fit": "medium",
-      "status": "new",
-      "portal": "freehire-search"
+      "status": "expired",
+      "portal": "freehire-search",
+      "rank_date": "2026-12-01"
     },
     "https://en-ae.whatjobs.com/pub_api__cpl__93719856__7102?utm_campaign=publisher&utm_medium=api&geoID=1743&utm_source=freehire.me": {
       "title": "AI-Powered Full-Stack Engineer for Fintech Platform",
@@ -7770,8 +7771,9 @@
       "url": "https://en-ae.whatjobs.com/pub_api__cpl__93719856__7102?utm_campaign=publisher&utm_medium=api&geoID=1743&utm_source=freehire.me",
       "first_seen": "2026-11-09",
       "fit": "medium",
-      "status": "new",
-      "portal": "freehire-search"
+      "status": "expired",
+      "portal": "freehire-search",
+      "rank_date": "2026-12-01"
     },
     "https://uk.whatjobs.com/pub_api__cpl__601832843__7082?utm_campaign=publisher&utm_medium=api&geoID=33&utm_source=freehire.me": {
       "title": "Full Stack Engineer (TypeScript / Node)",
@@ -7779,8 +7781,9 @@
       "url": "https://uk.whatjobs.com/pub_api__cpl__601832843__7082?utm_campaign=publisher&utm_medium=api&geoID=33&utm_source=freehire.me",
       "first_seen": "2026-11-09",
       "fit": "high",
-      "status": "new",
-      "portal": "freehire-search"
+      "status": "expired",
+      "portal": "freehire-search",
+      "rank_date": "2026-12-01"
     },
     "https://jobs.ashbyhq.com/getsquire/5838836c-cb29-4706-8ffb-7ba2c74d1280?utm_source=freehire.me": {
       "title": "Senior Backend Engineer, Payments Team",
@@ -7788,8 +7791,21 @@
       "url": "https://jobs.ashbyhq.com/getsquire/5838836c-cb29-4706-8ffb-7ba2c74d1280?utm_source=freehire.me",
       "first_seen": "2026-11-09",
       "fit": "medium",
-      "status": "new",
-      "portal": "freehire-search"
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 69.5,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Role is Node.js payment infrastructure: reconciliation, double-entry ledgers, and idempotent payment operations - near-exact match to Hokam's TrueIgTech payment-stack work",
+        "7+ years Node.js and proven fintech/payments production experience required - directly matches his profile",
+        "Nice-to-have: Stripe API experience"
+      ],
+      "gaps": [
+        "Role is Hybrid, mandatory in-office Tuesdays and Thursdays in Buenos Aires (CABA), Argentina - would require relocation, outside his stated geographic priority list",
+        "No visa sponsorship or relocation assistance mentioned anywhere in posting; visa sponsorship unverified",
+        "Listed as a Contract engagement type, not permanent employment"
+      ]
     },
     "https://hk.jobsdb.com/job/95683552?utm_source=freehire.me": {
       "title": "Senior Full Stack Software Engineer",
@@ -7797,8 +7813,9 @@
       "url": "https://hk.jobsdb.com/job/95683552?utm_source=freehire.me",
       "first_seen": "2026-11-09",
       "fit": "medium",
-      "status": "new",
-      "portal": "freehire-search"
+      "status": "expired",
+      "portal": "freehire-search",
+      "rank_date": "2026-12-01"
     },
     "https://remoteOK.com/remote-jobs/remote-feltsense-ai-engineer-silver-dev-1137691": {
       "title": "Feltsense AI Engineer",
@@ -7806,8 +7823,21 @@
       "url": "https://remoteOK.com/remote-jobs/remote-feltsense-ai-engineer-silver-dev-1137691",
       "first_seen": "2026-11-09",
       "fit": "low",
-      "status": "new",
-      "portal": "remoteok-search"
+      "status": "ranked",
+      "portal": "remoteok-search",
+      "rank_score": 37.4,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Daily use of AI coding agents (Claude Code, Cursor, Codex) matches his AI-first/agentic development practice",
+        "Fully remote, 'probably worldwide' - matches his top geographic priority",
+        "Strong backend skills requirement overlaps with his general backend engineering strength"
+      ],
+      "gaps": [
+        "Core requirement is multi-agent orchestration, self-improving agent harnesses, and LLM system design - none of this is in his profile; Node.js/TypeScript are only nice-to-haves",
+        "Requires prior technical leadership and setting engineering standards - conflicts with his IC-track positioning",
+        "No eligibility/work-rights language in posting (moot for a remote role)"
+      ]
     },
     "https://remoteOK.com/remote-jobs/remote-senior-vue-developer-lemon-io-1137688": {
       "title": "Senior Vue Developer",
@@ -7815,8 +7845,20 @@
       "url": "https://remoteOK.com/remote-jobs/remote-senior-vue-developer-lemon-io-1137688",
       "first_seen": "2026-11-09",
       "fit": "low",
-      "status": "new",
-      "portal": "remoteok-search"
+      "status": "ranked",
+      "portal": "remoteok-search",
+      "rank_score": 18.4,
+      "rank_verdict": "Poor Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Fully remote with async-friendly, flexible-hours culture",
+        "TypeScript is explicitly required across all stack variants"
+      ],
+      "gaps": [
+        "Core requirement is Vue.js/Nuxt.js frontend development (with .NET or Python as secondary backend) - a fundamental mismatch against his Node.js/NestJS backend specialization",
+        "Posting states 'We do not provide visa assistance' and the cooperation model excludes typical direct-hire benefits - possible deal-breaker signal",
+        "Agency-staffed frontend contract work does not build toward his Senior Backend -> Staff/Principal IC career trajectory"
+      ]
     },
     "https://weworkremotely.com/remote-jobs/alloy-founding-forward-deployed-engineer": {
       "title": "Founding Forward Deployed Engineer",
@@ -7824,8 +7866,9 @@
       "url": "https://weworkremotely.com/remote-jobs/alloy-founding-forward-deployed-engineer",
       "first_seen": "2026-11-09",
       "fit": "low",
-      "status": "new",
-      "portal": "weworkremotely-search"
+      "status": "expired",
+      "portal": "weworkremotely-search",
+      "rank_date": "2026-12-01"
     },
     "https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech": {
       "title": "Operations Engineer, BizTech",
@@ -7833,8 +7876,9 @@
       "url": "https://weworkremotely.com/remote-jobs/airbnb-operations-engineer-biztech",
       "first_seen": "2026-11-09",
       "fit": "low",
-      "status": "new",
-      "portal": "weworkremotely-search"
+      "status": "expired",
+      "portal": "weworkremotely-search",
+      "rank_date": "2026-12-01"
     },
     "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-processing": {
       "title": "Senior Software Engineer, Processing",
@@ -7842,8 +7886,9 @@
       "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-processing",
       "first_seen": "2026-11-09",
       "fit": "medium",
-      "status": "new",
-      "portal": "weworkremotely-search"
+      "status": "expired",
+      "portal": "weworkremotely-search",
+      "rank_date": "2026-12-01"
     },
     "https://weworkremotely.com/remote-jobs/squarespace-staff-software-engineer-revenue-systems": {
       "title": "Staff Software Engineer, Revenue Systems",
@@ -7851,8 +7896,9 @@
       "url": "https://weworkremotely.com/remote-jobs/squarespace-staff-software-engineer-revenue-systems",
       "first_seen": "2026-11-09",
       "fit": "medium",
-      "status": "new",
-      "portal": "weworkremotely-search"
+      "status": "expired",
+      "portal": "weworkremotely-search",
+      "rank_date": "2026-12-01"
     },
     "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-connectivity": {
       "title": "Staff Software Engineer - Connectivity",
@@ -7860,8 +7906,9 @@
       "url": "https://weworkremotely.com/remote-jobs/dremio-staff-software-engineer-connectivity",
       "first_seen": "2026-11-09",
       "fit": "medium",
-      "status": "new",
-      "portal": "weworkremotely-search"
+      "status": "expired",
+      "portal": "weworkremotely-search",
+      "rank_date": "2026-12-01"
     },
     "https://weworkremotely.com/remote-jobs/twikey-senior-java-developer": {
       "title": "Senior Java Developer",
@@ -8717,6 +8764,1412 @@
       ],
       "rank_location": "FLAG",
       "rank_deadline": "2026-12-16"
+    },
+    "https://il.linkedin.com/jobs/view/senior-backend-engineer-core-platform-at-bond-sports-4494395228": {
+      "title": "Senior Backend Engineer, Core Platform",
+      "company": "Bond Sports",
+      "location": "Tel Aviv-Yafo, Israel",
+      "url": "https://il.linkedin.com/jobs/view/senior-backend-engineer-core-platform-at-bond-sports-4494395228",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 76.3,
+      "rank_verdict": "Strong Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Core stack is a direct match: TypeScript, Node.js, production NestJS, PostgreSQL, AWS",
+        "Event-driven requirements (SQS/SNS/EventBridge/Kafka, idempotency, retries, dead-letter queues) map directly to his payment webhook/idempotency/reconciliation work",
+        "Posting explicitly values daily coding-agent use (Claude Code, Cursor, Codex), matching his AI-first development background"
+      ],
+      "gaps": [
+        "Location is Tel Aviv-Yafo, Israel with daily collaboration with a New York team; posting is silent on remote/hybrid/onsite policy and visa sponsorship - unverified",
+        "Domain is B2B sports-facility SaaS, not iGaming/fintech/crypto - transferable but not a direct domain match",
+        "No PTO/work-life-balance signals given in the posting"
+      ]
+    },
+    "https://it.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-at-jobgether-4495031381": {
+      "title": "Senior Back-end Engineer - Typescript/NodeJS",
+      "company": "Jobgether",
+      "location": "Italy",
+      "url": "https://it.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-at-jobgether-4495031381",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 57.5,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Strong match on Node.js, NestJS, TypeScript, PostgreSQL, MongoDB, AWS, Docker/Kubernetes",
+        "Daily AI coding assistant use expected, aligning with his Claude Code/agentic workflow background",
+        "Flexible hours and extra paid days off suggest respected work-life boundaries"
+      ],
+      "gaps": [
+        "Requires professional Rust experience - a hard requirement he does not have, not just a nice-to-have",
+        "Remote option is 'within Europe' only (plus a Riga office), not globally remote, so not clearly accessible from India - visa sponsorship unverified",
+        "Generic online-retail/marketplace domain, no iGaming/fintech/payments overlap; hiring company is unnamed"
+      ]
+    },
+    "https://de.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-at-jobgether-4495025547": {
+      "title": "Senior Back-end Engineer - Typescript/NodeJS",
+      "company": "Jobgether",
+      "location": "Germany",
+      "url": "https://de.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-at-jobgether-4495025547",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 57.5,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Strong match on Node.js, NestJS, TypeScript, PostgreSQL, MongoDB, AWS, Docker/Kubernetes",
+        "Daily AI coding assistant use expected, aligning with his Claude Code/agentic workflow background",
+        "Flexible hours and extra paid days off suggest respected work-life boundaries"
+      ],
+      "gaps": [
+        "Requires professional Rust experience - a hard requirement he does not have",
+        "Description says the partner wants someone 'based in Germany'; remote option is 'within Europe' only, not globally remote - visa sponsorship unverified",
+        "Generic online-retail/marketplace domain, no iGaming/fintech/payments overlap; hiring company is unnamed"
+      ]
+    },
+    "https://pt.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-at-jobgether-4495037083": {
+      "title": "Senior Back-end Engineer - Typescript/NodeJS",
+      "company": "Jobgether",
+      "location": "Portugal",
+      "url": "https://pt.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-at-jobgether-4495037083",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 57.5,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Strong match on Node.js, NestJS, TypeScript, PostgreSQL, MongoDB, AWS, Docker/Kubernetes",
+        "Daily AI coding assistant use expected, aligning with his Claude Code/agentic workflow background",
+        "Flexible hours and extra paid days off suggest respected work-life boundaries"
+      ],
+      "gaps": [
+        "Requires professional Rust experience - a hard requirement he does not have",
+        "Base location is Portugal; remote option is 'within Europe' only, not globally remote - visa sponsorship unverified",
+        "Generic online-marketplace domain, no iGaming/fintech/payments overlap; hiring company is unnamed"
+      ]
+    },
+    "https://br.linkedin.com/jobs/view/senior-backend-nodejs-engineer-remote-brazil-at-kake-4490829022": {
+      "title": "Senior Backend (NodeJS) Engineer - Remote - Brazil",
+      "company": "Kake",
+      "location": "Brazil",
+      "url": "https://br.linkedin.com/jobs/view/senior-backend-nodejs-engineer-remote-brazil-at-kake-4490829022",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 55.5,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Fully remote, pay quoted in USD",
+        "Core stack is Node.js/NestJS/TypeScript plus Kubernetes/containers, a strong match to primary skills",
+        "RESTful API design and Git-based workflow requirements align directly with his experience"
+      ],
+      "gaps": [
+        "Posting requires 6+ years backend experience; Hokam has ~3 years professional experience",
+        "Requires availability during EST business hours, a ~10.5hr offset from India that would push core hours into Indian nighttime",
+        "No citizenship/visa-sponsorship language at all - unverified; role is a staffing-agency contract to an undisclosed end client, not stated as permanent employment"
+      ]
+    },
+    "https://co.linkedin.com/jobs/view/senior-backend-nodejs-engineer-remote-colombia-at-kake-4490808992": {
+      "title": "Senior Backend (NodeJS) Engineer - Remote - Colombia",
+      "company": "Kake",
+      "location": "Colombia",
+      "url": "https://co.linkedin.com/jobs/view/senior-backend-nodejs-engineer-remote-colombia-at-kake-4490808992",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 54.9,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Fully remote, company blurb mentions competitive pay in USD",
+        "Node.js/NestJS/TypeScript plus Kubernetes/container deployment matches his primary stack",
+        "RESTful API design, documentation, and Git workflow requirements match his experience"
+      ],
+      "gaps": [
+        "Posting requires 6+ years backend experience; Hokam has ~3 years professional experience",
+        "Requires EST business-hours availability, a large offset from India time",
+        "No salary listed; no citizenship/visa-sponsorship language - unverified; project-based contract via a staffing agency, not confirmed permanent"
+      ]
+    },
+    "https://fr.linkedin.com/jobs/view/lead-d%C3%A9veloppeur-backend-node-js-nestjs-%E2%80%93-microservices-h-f-at-citech-4493413091": {
+      "title": "Lead Développeur Backend Node.js / NestJS – Microservices (H/F)",
+      "company": "CITECH",
+      "location": "Évry, France",
+      "url": "https://fr.linkedin.com/jobs/view/lead-d%C3%A9veloppeur-backend-node-js-nestjs-%E2%80%93-microservices-h-f-at-citech-4493413091",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 50.0,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Core stack is a near-exact match: Node.js 22+, NestJS 11+, TypeScript, Docker, AWS Lambda, GraphQL/REST, SQL/NoSQL",
+        "High-traffic, transactional booking-platform domain is similar in nature to his payment/reconciliation and real-time systems work",
+        "Mostly remote (4 of 5 days remote per week)"
+      ],
+      "gaps": [
+        "Requires fluent French, written and spoken - his profile lists only English and Hindi, no French",
+        "Requires at least 10 years of backend experience plus prior Lead Developer experience; he has ~3 years total, a major seniority gap for a Lead role",
+        "Hybrid in Évry, France with no citizenship/visa-sponsorship language - unverified"
+      ]
+    },
+    "https://es.linkedin.com/jobs/view/backend-developer-node-js-nest-js-at-econocom-espa%C3%B1a-4488204647": {
+      "title": "Backend Developer (Node.js & Nest.JS)",
+      "company": "Econocom España",
+      "location": "Madrid, Spain",
+      "url": "https://es.linkedin.com/jobs/view/backend-developer-node-js-nest-js-at-econocom-espa%C3%B1a-4488204647",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 51.5,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Core stack matches well: Node.js, NestJS, TypeScript, MongoDB, MySQL, Redis, PostgreSQL",
+        "Mostly remote in practice (only 2-3 in-person days per year required)",
+        "Posting explicitly values interest in AI-based productivity tools, aligning with his AI-first/agentic development practice"
+      ],
+      "gaps": [
+        "Posting is written for and requires Spanish-native speakers - his profile lists only English and Hindi, no Spanish",
+        "Requires residency in the Comunidad de Madrid, and no citizenship/visa-sponsorship language - unverified",
+        "Role requires only 2+ years of Node.js/NestJS experience (listed seniority 'Intermedio'), below his senior level"
+      ]
+    },
+    "https://eg.linkedin.com/jobs/view/mid-level-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489168624": {
+      "title": "Mid-level Backend Engineer - Node.js & NestJS - Remote - Egypt",
+      "company": "FullStack",
+      "location": "El Mansoura, Egypt",
+      "url": "https://eg.linkedin.com/jobs/view/mid-level-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489168624",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 0.0,
+      "rank_verdict": "Poor Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Core stack (Node.js, NestJS, TypeScript, AI coding tools including Claude Code) closely matches his primary skills, if eligibility were not a hard blocker"
+      ],
+      "gaps": [
+        "Eligibility gate failed - posting states verbatim: 'Applicants must be currently authorized to work in the country of this job posting on a full-time basis' and FullStack will not sponsor work visas. Hokam is an Indian citizen with no existing right to work in Egypt and no sponsorship path is offered",
+        "Role is mid-level (3+ years required), below his senior title"
+      ]
+    },
+    "https://eg.linkedin.com/jobs/view/mid-level-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489158882": {
+      "title": "Mid-level Backend Engineer - Node.js & NestJS - Remote - Egypt",
+      "company": "FullStack",
+      "location": "Giza, Egypt",
+      "url": "https://eg.linkedin.com/jobs/view/mid-level-backend-engineer-node-js-nestjs-remote-egypt-at-fullstack-4489158882",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 0.0,
+      "rank_verdict": "Poor Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Core stack (Node.js, NestJS, TypeScript, AI coding tools) matches his primary skills, if eligibility were not a hard blocker"
+      ],
+      "gaps": [
+        "Eligibility gate failed - posting states verbatim applicants must be authorized to work in Egypt and FullStack will not sponsor work visas now or in the future",
+        "Duplicate of a near-identical FullStack posting (different city variant), same hard eligibility block"
+      ]
+    },
+    "https://fr.linkedin.com/jobs/view/senior-backend-developer-typescript-f-h-at-tiime-4473621982": {
+      "title": "Senior Backend developer - Typescript F/H",
+      "company": "Tiime",
+      "location": "Paris, France",
+      "url": "https://fr.linkedin.com/jobs/view/senior-backend-developer-typescript-f-h-at-tiime-4473621982",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 65.2,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Explicitly offers a fully-remote option alongside French offices",
+        "Strong Node.js/TypeScript/microservices/DDD/Clean-Architecture stack match",
+        "SaaS domain (accounting/business software) is one of his target sectors, and engineering culture fits his technical-depth preference"
+      ],
+      "gaps": [
+        "Requires professional French fluency - his profile lists only English and Hindi, no French",
+        "Domain is generic B2B accounting/SaaS rather than his core iGaming/fintech-payments/crypto niche - adjacent, not direct",
+        "No citizenship/visa-sponsorship language on the posting - unverified for the non-remote office options"
+      ]
+    },
+    "https://pt.linkedin.com/jobs/view/senior-backend-engineer-node-js-typescript-at-talentco-4486039366": {
+      "title": "Senior Backend Engineer (Node.js / Typescript)",
+      "company": "TalentCo",
+      "location": "Portugal",
+      "url": "https://pt.linkedin.com/jobs/view/senior-backend-engineer-node-js-typescript-at-talentco-4486039366",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 66.2,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Strong compensation: €100,000-150,000 base plus meaningful early-stage equity",
+        "Fully remote work-from-anywhere-in-Portugal policy and fast-paced startup environment match his preference for autonomy and technical depth",
+        "Core Node.js/TypeScript backend requirement matches his primary stack; AI-first/agentic dev practice directly relevant to the role's AI-driven workflow focus"
+      ],
+      "gaps": [
+        "Role explicitly requires being based in Portugal rather than remote from any country; no visa-sponsorship language - unverified",
+        "Core product work (LLM integration, RAG, agentic AI workflows) is a new domain for him - he has AI-tooling usage but not production LLM/RAG system-building experience",
+        "Employer is an unnamed stealth startup recruited via a third-party agency, so company-specific claims cannot be independently verified"
+      ]
+    },
+    "https://ve.linkedin.com/jobs/view/staff-software-engineer-node-js-aws-remote-work-ref%23310862-at-bairesdev-4491718140": {
+      "title": "Staff Software Engineer (Node.js, AWS) - Remote Work",
+      "company": "BairesDev",
+      "location": "Venezuela",
+      "url": "https://ve.linkedin.com/jobs/view/staff-software-engineer-node-js-aws-remote-work-ref%23310862-at-bairesdev-4491718140",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 75.3,
+      "rank_verdict": "Strong Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Posting states \"100% remote work (from anywhere)\"",
+        "Explicitly values AI-assisted development across the delivery cycle, aligning with Claude Code/Codex usage",
+        "Staff-level IC role with end-to-end ownership matches his Staff/Principal IC career track"
+      ],
+      "gaps": [
+        "Requires 6+ years building Node.js/TypeScript backend systems vs his ~3 years total professional experience",
+        "Role is generic event-driven product engineering, not domain-matched to his iGaming/fintech/payments background",
+        "Eligibility/visa-sponsorship language is absent (role appears to be from-anywhere remote, so likely moot)"
+      ]
+    },
+    "https://br.linkedin.com/jobs/view/staff-software-engineer-node-js-aws-trabalho-remoto-at-bairesdev-4495054199": {
+      "title": "Staff Software Engineer (Node.js, AWS) - Trabalho Remoto",
+      "company": "BairesDev",
+      "location": "Salvador, Brazil",
+      "url": "https://br.linkedin.com/jobs/view/staff-software-engineer-node-js-aws-trabalho-remoto-at-bairesdev-4495054199",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 75.3,
+      "rank_verdict": "Strong Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Posting states \"Modalidade 100% remota - trabalhe de qualquer lugar\" (100% remote, work from anywhere)",
+        "Explicitly values AI-assisted development tools, aligning with Claude Code/Codex usage",
+        "Staff-level IC role matches his Staff/Principal IC career track"
+      ],
+      "gaps": [
+        "Duplicate of the BairesDev Venezuela posting (same role, Portuguese-language variant) - requires 6+ years vs his ~3 years experience",
+        "Generic event-driven product engineering, not domain-matched to iGaming/fintech",
+        "Eligibility/visa-sponsorship language absent (role appears from-anywhere remote, likely moot)"
+      ]
+    },
+    "https://gr.linkedin.com/jobs/view/senior-software-engineer-node-search-inference-platform-at-elastic-4496376239": {
+      "title": "Senior Software Engineer - Node - Search Inference - Platform",
+      "company": "Elastic",
+      "location": "Greece",
+      "url": "https://gr.linkedin.com/jobs/view/senior-software-engineer-node-search-inference-platform-at-elastic-4496376239",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 66.2,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Deep Node.js/TypeScript requirements (streams, worker threads, native addons, npm packaging) match his primary stack closely",
+        "\"As a distributed company\" framing and flexible-location benefit suggest remote-friendly culture",
+        "Values effective use of coding agents, aligning with his AI-first development experience"
+      ],
+      "gaps": [
+        "Role is a search/document-inference infra service, not domain-matched to iGaming/fintech/payments",
+        "Requires participation in an on-call rotation",
+        "Listing is for Greece specifically despite \"distributed company\" language, and visa sponsorship/right-to-work for India is unverified"
+      ]
+    },
+    "https://uk.linkedin.com/jobs/view/senior-software-engineer-node-js-typescript-at-seccl-4379708294": {
+      "title": "Senior software engineer (Node.js/TypeScript)",
+      "company": "Seccl",
+      "location": "London, UK",
+      "url": "https://uk.linkedin.com/jobs/view/senior-software-engineer-node-js-typescript-at-seccl-4379708294",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 75.7,
+      "rank_verdict": "Strong Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Direct fintech/regulated-industry domain match (\"Experience in regulated industries, ideally financial services or FinTech\")",
+        "Core stack match: Node.js, TypeScript, AWS serverless, MongoDB",
+        "Flexible office policy plus respected PTO (27 days + bank holidays)"
+      ],
+      "gaps": [
+        "Hybrid role based at a London/Bath/Edinburgh office with no visa sponsorship mentioned for a non-UK applicant",
+        "Mentoring/technical-delivery-leadership duties edge toward people-management, a stated growth area",
+        "No salary figure disclosed"
+      ]
+    },
+    "https://de.linkedin.com/jobs/view/senior-software-engineer-node-js-typescript-x-f-m-at-doctolib-4485336738": {
+      "title": "Senior Software Engineer - Node.js/TypeScript (x/f/m)",
+      "company": "Doctolib",
+      "location": "Berlin, Germany",
+      "url": "https://de.linkedin.com/jobs/view/senior-software-engineer-node-js-typescript-x-f-m-at-doctolib-4485336738",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 58.5,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Core stack match: Node.js, TypeScript, PostgreSQL, Kubernetes, CI/CD",
+        "\"Relocation support in case of international mobility\" offered as a benefit",
+        "Enterprise SaaS counts toward his target-sector bonus list"
+      ],
+      "gaps": [
+        "Requires hands-on production experience building LLM-based features and handling their failure modes - a real gap vs his AI-assisted dev-tool usage",
+        "Hybrid role, \"up to 2 remote days per week\" - mostly office-based, in tension with his remote preference",
+        "No explicit visa-sponsorship statement beyond general relocation-support language; unverified"
+      ]
+    },
+    "https://id.linkedin.com/jobs/view/sr-backend-engineer-ii-payment-at-ajaib-4493973328": {
+      "title": "Sr. Backend Engineer II - Payment",
+      "company": "Ajaib",
+      "location": "Jakarta, Indonesia",
+      "url": "https://id.linkedin.com/jobs/view/sr-backend-engineer-ii-payment-at-ajaib-4493973328",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 68.5,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Payments/ledger/reconciliation domain is an almost exact match to his TrueIgTech payment-stack work",
+        "Culture emphasis on correctness-first, idempotency, and business-outcome ownership matches his stated strengths closely",
+        "Direct fintech/payments target-sector bonus"
+      ],
+      "gaps": [
+        "Primary language requirement is \"Strong in Java, Go, or another modern backend language,\" not Node.js/TypeScript - a real stack mismatch",
+        "Location policy is internally contradictory: \"fully remote\" claim vs \"Hybrid Work Arrangement\" benefit",
+        "No citizenship/visa-sponsorship language for a non-Indonesian hire; unverified"
+      ]
+    },
+    "https://th.linkedin.com/jobs/view/sr-backend-engineer-ii-payment-at-ajaib-4493978145": {
+      "title": "Sr. Backend Engineer II - Payment",
+      "company": "Ajaib",
+      "location": "Thailand",
+      "url": "https://th.linkedin.com/jobs/view/sr-backend-engineer-ii-payment-at-ajaib-4493978145",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 68.5,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Duplicate of the Ajaib Jakarta posting (same payments/ledger/reconciliation role, Thailand-location variant)",
+        "Correctness-first, idempotency-focused culture matches his stated strengths",
+        "Direct fintech/payments target-sector bonus"
+      ],
+      "gaps": [
+        "Primary language requirement is Java/Go, not Node.js/TypeScript",
+        "Location/remote policy contradictory; unclear if role is Jakarta- or Thailand-based",
+        "No citizenship/visa-sponsorship language for a non-local hire; unverified"
+      ]
+    },
+    "https://www.linkedin.com/jobs/view/software-engineer-bridge-at-stripe-4492211857": {
+      "title": "Software Engineer, Bridge",
+      "company": "Stripe",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-bridge-at-stripe-4492211857",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 72.7,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Stablecoin cross-border payments domain closely matches his payment-stack and crypto swap-matching engine (Verslan) experience",
+        "Strong USD compensation range ($156,800-$285,600) aligns with his #2 geographic priority",
+        "Fintech/crypto counts toward his target-sector bonus"
+      ],
+      "gaps": [
+        "\"Remote\" is defined relative to distance from a US Stripe office (35+ miles), with no relocation coverage - visa sponsorship unverified",
+        "Primary backend frameworks named are Rails/Django, with Express only a bonus mention",
+        "No PTO/work-life-balance signals found in the fetched text"
+      ]
+    },
+    "https://www.linkedin.com/jobs/view/software-engineer-bridge-at-stripe-4491486801": {
+      "title": "Software Engineer, Bridge",
+      "company": "Stripe",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-bridge-at-stripe-4491486801",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 66.2,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Crypto/blockchain experience is called out as 'a big plus', matching Hokam's crypto swap-matching engine (Verslan) background",
+        "US-based with USD compensation ($156,800-$285,600/yr), matching his #2 geographic priority",
+        "Role allows remote work (35+ miles from office) with sole project ownership, matching his end-to-end ownership strength"
+      ],
+      "gaps": [
+        "No work-authorization/visa sponsorship language found - unverified for an Indian citizen with no existing US work rights",
+        "Core requirement is generic backend+SQL with Rails/Django/Express as bonus frameworks, not Node.js/NestJS/TypeScript specifically",
+        "Remote policy is ambiguous (hybrid/office-assignable), and Stripe states it does not cover relocation costs"
+      ]
+    },
+    "https://it.linkedin.com/jobs/view/software-engineer-iii-backend-consumer-payment-services-domain-at-satispay-4397629412": {
+      "title": "Software Engineer III, Backend - Consumer Payment & Services Domain",
+      "company": "Satispay",
+      "location": "Milan, Italy",
+      "url": "https://it.linkedin.com/jobs/view/software-engineer-iii-backend-consumer-payment-services-domain-at-satispay-4397629412",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 47.0,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Direct fintech/payments domain (BNPL, mobile top-ups, IBAN transfers) matches his payment-stack background",
+        "AWS and PostgreSQL usage overlaps with his secondary stack",
+        "Encourages AI-tool usage in daily development, matching his AI-first workflow"
+      ],
+      "gaps": [
+        "Core stack is Java/Spring Boot, not Node.js/NestJS/TypeScript - a fundamental language mismatch",
+        "Hybrid onsite in Milan (2 days/week) with no visa-sponsorship language found for a non-EU candidate",
+        "Only 3+ years experience required, roughly junior-to-mid level relative to his Senior/Staff-track seniority"
+      ]
+    },
+    "https://ch.linkedin.com/jobs/view/senior-software-engineer-80-100%25-trading-at-sygnum-bank-4482082693": {
+      "title": "Senior Software Engineer (80-100%) - Trading",
+      "company": "Sygnum Bank",
+      "location": "Zurich, Switzerland",
+      "url": "https://ch.linkedin.com/jobs/view/senior-software-engineer-80-100%25-trading-at-sygnum-bank-4482082693",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 54.4,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Crypto-native bank building trading infrastructure - strong overlap with his crypto swap-matching engine and real-time poker platform experience",
+        "Kafka, Redis, PostgreSQL, Docker, Kubernetes all match his secondary stack",
+        "Mentoring and production-incident ownership responsibilities match his end-to-end ownership strength"
+      ],
+      "gaps": [
+        "Core stack is Java 21+/Quarkus/Spring, not Node.js/NestJS - fundamental language mismatch",
+        "Hybrid in Zurich (3 days office), remote capped at 20 days/year from approved countries only; no visa-sponsorship language found",
+        "TypeScript/React only mentioned as a UI-side 'beneficial' skill, not the core backend language"
+      ]
+    },
+    "https://dk.linkedin.com/jobs/view/software-engineer-transactions-at-flatpay-4494130261": {
+      "title": "Software Engineer, Transactions",
+      "company": "Flatpay",
+      "location": "Herlev, Denmark",
+      "url": "https://dk.linkedin.com/jobs/view/software-engineer-transactions-at-flatpay-4494130261",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 69.4,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Payments/settlements/reconciliation domain is an extremely close match to his idempotent-webhook and lock-protected reconciliation work at TrueIgTech",
+        "Explicitly names Claude Code as a daily AI coding tool, directly matching his AI-first development profile",
+        "RabbitMQ, AWS SQS, Docker, AWS overlap strongly with his secondary stack; Denmark matches his #3 geographic priority"
+      ],
+      "gaps": [
+        "Primary backend language is Java/Spring Boot, not Node.js/NestJS/TypeScript",
+        "No remote/hybrid policy stated - description implies full-time Copenhagen office presence; visa sponsorship unverified for a non-EU candidate",
+        "No PTO or culture signals given beyond general team description"
+      ]
+    },
+    "https://it.linkedin.com/jobs/view/senior-backend-software-engineer-consumer-growth-at-satispay-4439985917": {
+      "title": "Senior Backend Software Engineer - Consumer Growth",
+      "company": "Satispay",
+      "location": "Milan, Italy",
+      "url": "https://it.linkedin.com/jobs/view/senior-backend-software-engineer-consumer-growth-at-satispay-4439985917",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 51.5,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Payment flows and identity-verification domain overlaps with his fintech/payments background",
+        "Senior IC role with mentoring responsibilities and no direct reports matches his Staff/Principal IC-track preference",
+        "Unlimited PTO explicitly offered, matching his requirement for respected time off"
+      ],
+      "gaps": [
+        "Core stack is Java/Spring Boot, not Node.js/NestJS/TypeScript",
+        "Hybrid onsite 2 days/week in Milan; relocation support is mentioned but no explicit work-visa sponsorship language",
+        "GenAI/LLM backend focus is listed as a nice-to-have outside his demonstrated experience"
+      ]
+    },
+    "https://ca.linkedin.com/jobs/view/senior-backend-engineer-at-venn-4496319023": {
+      "title": "Senior Backend Engineer",
+      "company": "Venn",
+      "location": "Toronto, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-backend-engineer-at-venn-4496319023",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 51.2,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Fintech product domain (cards, lending, transfers, banking-partner integrations) matches his payments background directly",
+        "Early-stage, high-ownership, results-driven culture matches his business-outcome-oriented, end-to-end ownership strengths",
+        "Generous leave policy (4 weeks vacation + unlimited sick/personal days) matches his requirement for respected PTO"
+      ],
+      "gaps": [
+        "Requires 5+ years of professional Java experience as the primary language, not Node.js/NestJS/TypeScript",
+        "No remote/hybrid/onsite policy stated on the page, and no visa-sponsorship language for a non-Canadian candidate",
+        "Toronto, Canada is outside his stated geographic priority order (remote > US > Europe/Denmark > India)"
+      ]
+    },
+    "https://rs.linkedin.com/jobs/view/senior-backend-engineer-sportsbook-%2B-casino-remote-igaming-at-vyking-4496366169": {
+      "title": "Senior Backend Engineer - Sportsbook + Casino | Remote | iGaming",
+      "company": "Vyking",
+      "location": "Serbia",
+      "url": "https://rs.linkedin.com/jobs/view/senior-backend-engineer-sportsbook-%2B-casino-remote-igaming-at-vyking-4496366169",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 74.4,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Explicitly 'a full-time, fully remote role' - matches his top geographic priority",
+        "iGaming sportsbook+casino domain with wallet debits/credits, rollbacks, and idempotent APIs is an almost exact match to his TrueIgTech payment-stack work",
+        "Node.js is explicitly listed as a 'nice to have', and AI coding assistant/agent experience is also called out, aligning with his AI-first profile"
+      ],
+      "gaps": [
+        "Primary required language is Go, not Node.js/NestJS/TypeScript - Node.js is only a 'nice to have'",
+        "No PTO or work-authorization language stated for this fully remote, globally-hired role",
+        "No salary information disclosed to confirm compensation competitiveness"
+      ]
+    },
+    "https://be.linkedin.com/jobs/view/backend-engineer-sports-betting-ghent-belgium-at-gaming1-4488710563": {
+      "title": "BACKEND ENGINEER - SPORTS BETTING (GHENT - BELGIUM)",
+      "company": "GAMING1",
+      "location": "Ghent, Belgium",
+      "url": "https://be.linkedin.com/jobs/view/backend-engineer-sports-betting-ghent-belgium-at-gaming1-4488710563",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 55.9,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Sports-betting/iGaming domain with live-event traffic spikes directly matches his TrueIgTech game-automation and scale experience",
+        "Up to 50% remote work allowed, partially matching his flexible-hybrid preference",
+        "RabbitMQ, Kafka, PostgreSQL, Docker/Kubernetes, and Datadog all overlap with his secondary stack"
+      ],
+      "gaps": [
+        "Required language is a statically typed language such as C#/.NET, Java, Kotlin, or Go - Node.js/TypeScript isn't listed among the examples",
+        "Seniority is listed as 'Associate', which may be below his Senior/Staff-track level",
+        "Hybrid onsite in Ghent, Belgium with no visa-sponsorship language found for a non-EU candidate"
+      ]
+    },
+    "https://mt.linkedin.com/jobs/view/senior-backend-engineer-go-at-block-labs-4324693013": {
+      "title": "Senior Backend Engineer (Go)",
+      "company": "Block Labs",
+      "location": "Malta",
+      "url": "https://mt.linkedin.com/jobs/view/senior-backend-engineer-go-at-block-labs-4324693013",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 42.5,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "iGaming/player-engagement domain (payments, player data, platform integrity integrations) matches background directly",
+        "High-throughput, real-time, distributed-systems focus aligns with technical interests",
+        "Culture described as 'mature, mission-driven, low-ego' fits preference for autonomy"
+      ],
+      "gaps": [
+        "Primary language is Go, not Node.js/TypeScript - a fundamental stack mismatch",
+        "Remote/hybrid/onsite policy not stated anywhere in the posting",
+        "No eligibility or visa-sponsorship language - unverified"
+      ]
+    },
+    "https://es.linkedin.com/jobs/view/senior-backend-engineer-sports-at-leovegas-group-4449126170": {
+      "title": "Senior Backend Engineer - Sports",
+      "company": "LeoVegas Group",
+      "location": "Málaga, Spain",
+      "url": "https://es.linkedin.com/jobs/view/senior-backend-engineer-sports-at-leovegas-group-4449126170",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 42.5,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Online gambling/sports-betting domain (LeoVegas) is a strong experience match",
+        "Kafka, microservices, and event-driven architecture requirements overlap with current skillset",
+        "Mentoring + on-call + end-to-end ownership scope suits a senior IC profile"
+      ],
+      "gaps": [
+        "Core required stack is Java/Spring Boot, not Node.js/TypeScript - fundamental language mismatch",
+        "Hybrid onsite requirement in Malaga, Spain with no visa-sponsorship language",
+        "Visa sponsorship unverified - posting is silent on work rights"
+      ]
+    },
+    "https://be.linkedin.com/jobs/view/backend-engineer-technology-department-liege-belgium-at-gaming1-4442636077": {
+      "title": "BACKEND ENGINEER - TECHNOLOGY DEPARTMENT (LIEGE-BELGIUM)",
+      "company": "GAMING1",
+      "location": "Liège, Belgium",
+      "url": "https://be.linkedin.com/jobs/view/backend-engineer-technology-department-liege-belgium-at-gaming1-4442636077",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 45.0,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "iGaming domain (casino, sports betting, poker) is a strong experience match",
+        "PostgreSQL and RabbitMQ event-driven messaging overlap with secondary skillset",
+        "Small, autonomous teams with end-to-end ownership matches behavioral preference for autonomy and business-outcome focus"
+      ],
+      "gaps": [
+        "Primary stack is .NET/C#, not Node.js/TypeScript - fundamental language mismatch",
+        "Posting labels the role 'Entry level' despite senior-scope ownership responsibilities",
+        "Hybrid (50% remote) in Liege, Belgium with no visa-sponsorship language mentioned"
+      ]
+    },
+    "https://www.linkedin.com/jobs/view/senior-back-end-engineer-ruby-on-rails-go-at-prizepicks-4427188083": {
+      "title": "Senior Back End Engineer (Ruby on Rails & GO)",
+      "company": "PrizePicks",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/senior-back-end-engineer-ruby-on-rails-go-at-prizepicks-4427188083",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "expired",
+      "portal": "linkedin-search",
+      "rank_date": "2026-12-01"
+    },
+    "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-back-end-senior-h-f-%E2%80%93-syst%C3%A8mes-distribu%C3%A9s-paris-75-at-mindrh-formation-4496550430": {
+      "title": "Développeur Back-End Senior H/F – Systèmes Distribués | Paris(75)",
+      "company": "MindRH Formation",
+      "location": "Paris, France",
+      "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-back-end-senior-h-f-%E2%80%93-syst%C3%A8mes-distribu%C3%A9s-paris-75-at-mindrh-formation-4496550430",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 57.9,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Real-time poker platform background (IC-Poker) is a near-exact domain match for this Poker-team role",
+        "Redis/Kafka, high-traffic and distributed/event-driven architecture requirements align strongly with experience",
+        "Node.js is explicitly listed as 'an important asset' - a direct match to primary skillset"
+      ],
+      "gaps": [
+        "Onsite-only in Paris with no remote work mentioned, requiring relocation to France",
+        "Fluent French required - not currently met (profile lists only English/Hindi)",
+        "Posting states a Maths Sup/Maths Spe preparatory-school background is mandatory and disqualifying, which his BCA degree does not satisfy",
+        "No visa-sponsorship language mentioned"
+      ]
+    },
+    "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-blaze-talent-4493914406": {
+      "title": "Senior Backend Engineer",
+      "company": "Blaze Talent",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-blaze-talent-4493914406",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 64.2,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "TypeScript, Postgres, Redis, AWS, and Kubernetes are all explicitly listed preferred skills - strong direct match",
+        "Real-money gaming/social-casino startup with explicit preference for gambling/crypto background - strong domain match",
+        "Remote culture with only one fixed meeting matches preference for autonomy and flexible remote work"
+      ],
+      "gaps": [
+        "Posting explicitly states: 'This role is only open to candidates based in the U.S. at this time. Sponsorship is not available' - disqualifying for an Indian citizen with no U.S. work rights",
+        "Otherwise near-ideal US-market/USD-comp, high-technical-fit opportunity is unreachable due to the location/sponsorship restriction"
+      ]
+    },
+    "https://ca.linkedin.com/jobs/view/back-end-developer-at-bet99-4413583678": {
+      "title": "Back End Developer",
+      "company": "BET99",
+      "location": "Canada",
+      "url": "https://ca.linkedin.com/jobs/view/back-end-developer-at-bet99-4413583678",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 33.0,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "'Work remotely across Canada' arrangement matches preference for remote work",
+        "Gaming-industry experience (payments, game integration, KYC) listed as nice-to-have, giving some iGaming domain overlap",
+        "Kafka/Redis listed as nice-to-have, a minor secondary-skill overlap"
+      ],
+      "gaps": [
+        "Core required stack is Java/Spring/Hibernate/Struts/JPA - a fundamental mismatch with Node.js/TypeScript",
+        "Role explicitly takes feature direction from a Senior Software Engineer, suggesting less autonomy than his current senior role",
+        "Remote is scoped to Canada only; Canadian work authorization/visa sponsorship unverified"
+      ]
+    },
+    "https://ru.linkedin.com/jobs/view/senior-backend-engineer-go-at-block-labs-4324979717": {
+      "title": "Senior Backend Engineer (Go)",
+      "company": "Block Labs",
+      "location": "Kosovo/Russia",
+      "url": "https://ru.linkedin.com/jobs/view/senior-backend-engineer-go-at-block-labs-4324979717",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "linkedin-search",
+      "rank_score": 42.5,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "iGaming/player-engagement domain (payments, player data, platform integrity integrations) matches background directly",
+        "High-throughput, real-time, distributed-systems focus aligns with technical interests",
+        "Culture described as 'mature, mission-driven, low-ego' fits preference for autonomy"
+      ],
+      "gaps": [
+        "Primary language is Go, not Node.js/TypeScript - fundamental stack mismatch",
+        "Remote/hybrid/onsite policy not stated; listed company location (Kosovo) conflicts with the page's U.S. location header",
+        "No eligibility or visa-sponsorship language - unverified"
+      ]
+    },
+    "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202": {
+      "title": "Senior Software Developer",
+      "company": "Loopio Inc.",
+      "location": "Toronto, Canada (Remote)",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "remoteok-search",
+      "rank_score": 33.8,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Remote-first company with full WFH budget/equipment",
+        "Provides a Claude account for work, aligning with Hokam's AI-first/agentic dev interest",
+        "Good benefits from day one (health, learning stipend)"
+      ],
+      "gaps": [
+        "Core stack is Python/ML/NLP/LLM-agentic pipelines, not Node.js/NestJS/TypeScript",
+        "No iGaming/fintech/payments domain overlap - role is AI/LLM document features",
+        "Backend language outside Node/TS as primary stack is a fundamental skills mismatch"
+      ]
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering": {
+      "title": "Staff Software Engineer, Backend Engineering",
+      "company": "Maven Clinic",
+      "location": "Remote (Anywhere)",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "weworkremotely-search",
+      "rank_score": 40.2,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Staff-level IC role matches his stated Staff/Principal IC career track",
+        "Distributed systems, microservices, and cloud architecture work is transferable",
+        "High compensation ($225k-$260k) plus equity"
+      ],
+      "gaps": [
+        "Requires 8+ years backend/platform experience; Hokam has ~2 years professional experience",
+        "Stack is Java/Python/Go - no Node.js/NestJS/TypeScript mentioned anywhere in posting",
+        "Hybrid NYC model (onsite Tue-Thu) conflicts with remote preference; no citizenship language but visa sponsorship unverified"
+      ],
+      "deadline": "2026-12-31"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering": {
+      "title": "Senior Software Engineer, Backend Engineering",
+      "company": "Maven Clinic",
+      "location": "Remote (Anywhere)",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "weworkremotely-search",
+      "rank_score": 42.8,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Senior title matches his current level",
+        "High compensation ($195k-$230k) plus equity",
+        "Distributed systems/cloud/microservices work is transferable experience"
+      ],
+      "gaps": [
+        "Stack is Java/Python/Go, not Node.js/NestJS/TypeScript",
+        "Hybrid NYC onsite requirement (3 days/week) conflicts with remote preference",
+        "No iGaming/fintech-specific domain overlap; visa sponsorship unverified"
+      ],
+      "deadline": "2026-12-30"
+    },
+    "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans": {
+      "title": "Senior Backend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "location": "Remote (Anywhere)",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "weworkremotely-search",
+      "rank_score": 57.2,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Fintech/lending domain strongly matches his payments background",
+        "Node.js is explicitly listed among accepted backend languages",
+        "PTO, parental leave, and wellness benefits explicitly mentioned (no deal-breaker signals)"
+      ],
+      "gaps": [
+        "Requires 6+ years leading large business-critical projects; Hokam has ~2 years",
+        "Role is scoped to living/working 'anywhere in the U.S.' (and Canada ex-Quebec), not clearly open to India-based remote; sponsorship unverified",
+        "Team description emphasizes React/TypeScript frontend work despite the 'Backend' title"
+      ],
+      "deadline": "2026-12-30"
+    },
+    "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform": {
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "company": "Stripe",
+      "location": "Remote (Anywhere)",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "weworkremotely-search",
+      "rank_score": 58.2,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "High-volume money-movement systems closely match his payments/fintech background",
+        "Stripe is a strong name in his target fintech/payments sector",
+        "Language-agnostic interview process means stack is not a barrier"
+      ],
+      "gaps": [
+        "Remote policy described only as 'distributed and hybrid' with no specifics on in-person requirements",
+        "No eligibility/work-rights information provided anywhere on the posting; sponsorship unverified",
+        "Full JD is gated behind a free account signup, so scope/seniority fit is only partially verifiable"
+      ],
+      "deadline": "2026-12-24"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-trusted-agentic-development": {
+      "title": "Backend Engineer, Trusted Agentic Development",
+      "company": "GitLab",
+      "location": "Remote (Anywhere)",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-trusted-agentic-development",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "weworkremotely-search",
+      "rank_score": 35.8,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Agentic AI code-validation focus aligns with his Claude Code/Codex AI-first workflow interest",
+        "All-remote, async-first team culture with flexible PTO explicitly mentioned",
+        "Backend ownership from design to production rollout matches his end-to-end ownership strength"
+      ],
+      "gaps": [
+        "Posting states role is 'based in Poland' with pay 'for residents of the EU, applicable in the specified country or countries only' - geo-locked with no relocation/sponsorship mentioned, fails eligibility",
+        "Core required languages are Rust/Ruby/Go/Python, not Node.js/NestJS/TypeScript",
+        "Not in a target sector (iGaming/fintech/SaaS/crypto); dev-tooling domain is unrelated to his payments/iGaming background"
+      ],
+      "deadline": "2026-12-23"
+    },
+    "https://freehire.me/jobs/node-js-typescript-backend-developer-kovai-soft-technologies-piy2taeu": {
+      "title": "Node.js/TypeScript Backend Developer",
+      "company": "Kovai Soft Technologies",
+      "location": "India; Remote",
+      "url": "https://freehire.me/jobs/node-js-typescript-backend-developer-kovai-soft-technologies-piy2taeu",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 53.2,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Core stack is Node.js/TypeScript + AWS SQS, directly matching his primary/secondary skills",
+        "Payment gateway/subscription billing integration overlaps with his payment-stack experience",
+        "India-based remote role, no relocation needed"
+      ],
+      "gaps": [
+        "Posting requires 10+ years experience vs Hokam's ~2 years - large seniority gap",
+        "Job description contains an unfilled placeholder ('[Mention Required Experience]'), indicating an unclear/unpolished posting",
+        "No PTO, benefits, or culture information provided"
+      ]
+    },
+    "https://freehire.me/jobs/senior-node-js-typescript-backend-engineer-card-platform-contract-placements24-6jca35vy": {
+      "title": "Senior Node.js/TypeScript Backend Engineer – Card Platform (Contract)",
+      "company": "Placements24",
+      "location": "Stellenbosch, South Africa",
+      "url": "https://freehire.me/jobs/senior-node-js-typescript-backend-engineer-card-platform-contract-placements24-6jca35vy",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 55.0,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Node.js/TypeScript backend on a fintech card platform strongly matches his primary stack",
+        "Card-platform/payments domain closely mirrors his Apple Pay/Google Pay/PayCom payment-stack work at TrueIgTech",
+        "Kotlin/Java integration exposure could be a useful adjacent skill to build"
+      ],
+      "gaps": [
+        "Fixed-term contract (6-12 months), not permanent, based in Stellenbosch, South Africa with no remote option or sponsorship info stated",
+        "South Africa is outside his stated geographic priority order (remote > US > Europe/Denmark > India)",
+        "No PTO, benefits, or culture signals in the posting; visa/work-rights status unverified"
+      ]
+    },
+    "https://freehire.me/jobs/senior-node-js-typescript-backend-engineer-boardroom-appointments-oci5mx2c": {
+      "title": "Senior Node.js & Typescript Backend Engineer",
+      "company": "Boardroom Appointments",
+      "location": "Cape Town, South Africa",
+      "url": "https://freehire.me/jobs/senior-node-js-typescript-backend-engineer-boardroom-appointments-oci5mx2c",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 38.2,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Senior level (5+ yrs) matches his experience band",
+        "SQL/NoSQL database and message-broker requirements align with his backend skillset"
+      ],
+      "gaps": [
+        "Description names Java as 'the main language' despite the Node.js/TypeScript title - fundamental stack mismatch risk",
+        "No remote/hybrid policy stated - appears Cape Town-based onsite",
+        "No eligibility/visa-sponsorship language for a non-South-African applicant - visa sponsorship unverified"
+      ]
+    },
+    "https://freehire.me/jobs/remote-node-js-typescript-backend-engineer-ai-driven-sprint-bluelight-qvvfuxm5": {
+      "title": "Remote Node.js/TypeScript Backend Engineer — AI-Driven Sprint",
+      "company": "Bluelight",
+      "location": "Argentina (Remote)",
+      "url": "https://freehire.me/jobs/remote-node-js-typescript-backend-engineer-ai-driven-sprint-bluelight-qvvfuxm5",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 36.5,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "TypeScript and SQL experience transfers to the role",
+        "Daily AI-coding-tool use in production matches his AI-first (Claude Code) workflow"
+      ],
+      "gaps": [
+        "Role is actually full-stack (React/TypeScript UI + Azure SQL); Node.js is not even among the listed required skills despite the title",
+        "Explicitly 'Fully remote contract (LATAM)' with US-timezone core hours - unclear India-based applicants are eligible despite the 'remote' label",
+        "Contract (not permanent) position"
+      ]
+    },
+    "https://freehire.me/jobs/middle-node-js-backend-engineer-typescript-fintech-nerdysoft-wqhrs3v3": {
+      "title": "Middle Node.js Backend Engineer (TypeScript) — FinTech",
+      "company": "Nerdysoft",
+      "location": "Remote",
+      "url": "https://freehire.me/jobs/middle-node-js-backend-engineer-typescript-fintech-nerdysoft-wqhrs3v3",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 76.2,
+      "rank_verdict": "Strong Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Direct FinTech payments/banking/compliance integration work mirrors his payment-stack experience (Apple Pay, Google Pay, PayCom, Fyntek)",
+        "Posting explicitly names Claude Code as a daily AI coding assistant",
+        "Fully remote with 18 days PTO, matching his remote-first and respected-PTO priorities"
+      ],
+      "gaps": [
+        "Leveled 'Middle', a likely title/seniority step down from his current Senior role",
+        "Posting is silent on citizenship/visa - sponsorship/remote-from-India eligibility unverified",
+        "English B2 requirement stated; his profile is 'professional' English, so comfortably above bar but worth noting"
+      ]
+    },
+    "https://freehire.me/jobs/remote-node-js-typescript-backend-engineer-ownership-bluelight-hmv3tafd": {
+      "title": "Remote Node.js/TypeScript Backend Engineer — Ownership",
+      "company": "Bluelight",
+      "location": "La Pampa, Argentina (Remote)",
+      "url": "https://freehire.me/jobs/remote-node-js-typescript-backend-engineer-ownership-bluelight-hmv3tafd",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 36.5,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "TypeScript and SQL/Azure experience transfers",
+        "Daily AI-coding-tool review work matches his AI-first workflow"
+      ],
+      "gaps": [
+        "Role is full-stack (React/TypeScript + Azure SQL), not backend-focused despite the title; Node.js is not a listed skill",
+        "Stated as 'fully remote for LATAM' with US-timezone overlap - India-based eligibility unverified despite 'remote' label",
+        "Contract (not permanent) position; description text was truncated/unclear on the page"
+      ]
+    },
+    "https://freehire.me/jobs/senior-software-engineer-backend-node-js-typescript-portchain-ew2rqfmd": {
+      "title": "Senior Software Engineer - Backend / Node.js & TypeScript",
+      "company": "Portchain",
+      "location": "Copenhagen, Denmark",
+      "url": "https://freehire.me/jobs/senior-software-engineer-backend-node-js-typescript-portchain-ew2rqfmd",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 68.8,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Denmark matches his stated geographic priority (remote > US > wider Europe/Denmark > India)",
+        "Strong direct match on production Node.js/TypeScript/PostgreSQL backend work plus cloud deployment",
+        "AI is described as core to the engineering workflow, aligning with his AI-first (Claude Code) approach"
+      ],
+      "gaps": [
+        "Posting implies Copenhagen office-based work ('flexible working hours in our Copenhagen office') with no stated remote option or visa sponsorship - relocation feasibility unverified",
+        "Domain is maritime shipping/logistics SaaS, outside his core iGaming/fintech/crypto experience (preference only, not a filter)",
+        "No explicit PTO or work-life-balance signals in the posting"
+      ]
+    },
+    "https://freehire.me/jobs/senior-backend-developer-typescript-node-js-m-w-d-bei-eurorad-gmbh-ul6robxp": {
+      "title": "Senior Backend Developer – TypeScript / Node.js",
+      "company": "eurorad GmbH",
+      "location": "Köln, Germany",
+      "url": "https://freehire.me/jobs/senior-backend-developer-typescript-node-js-m-w-d-bei-eurorad-gmbh-ul6robxp",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 63.9,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "FinTech leasing-platform domain (partner APIs for lessors/insurers) aligns with his payments background",
+        "Posting explicitly names Claude Code as the AI agent used for complex feature work",
+        "TypeScript/Node.js/PostgreSQL stack is a direct match to his primary skillset"
+      ],
+      "gaps": [
+        "Requires 'Fluent in German and English' - German is not in his language profile (English professional, Hindi native) - significant gap",
+        "Hybrid Cologne role described only as 'teilweise mobiles Arbeiten' (partly mobile), with no visa sponsorship mentioned",
+        "First/sole internal backend hire role includes mentoring a junior developer, edging toward people-adjacent responsibility outside his pure-IC preference"
+      ]
+    },
+    "https://freehire.me/jobs/backend-engineer-node-js-typescript-sign-up-sinch-t6imrrmd": {
+      "title": "Backend Engineer - Node.js/TypeScript (Sign-Up)",
+      "company": "Sinch",
+      "location": "Stockholm, Sweden",
+      "url": "https://freehire.me/jobs/backend-engineer-node-js-typescript-sign-up-sinch-t6imrrmd",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 63.0,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Kubernetes/Docker/distributed-systems requirements match his scale and concurrency interests",
+        "Large global CPaaS platform (Sinch) offers real technical depth/scale consistent with his challenge-seeking profile",
+        "'Build-ship-run' end-to-end ownership model matches his stated strength"
+      ],
+      "gaps": [
+        "TypeScript is listed only as 'a plus' rather than a core requirement - primary-language emphasis is softer than other roles",
+        "Requires willingness to work hybrid from the Stockholm office, with no visa sponsorship mentioned",
+        "Domain (sign-up/verification for a communications platform) is adjacent to, not a direct match for, his fintech/iGaming background"
+      ]
+    },
+    "https://freehire.me/jobs/staff-senior-backend-engineer-node-js-typescript-develguru-a7g5rzmi": {
+      "title": "Staff / Senior Backend Engineer (Node.js + TypeScript)",
+      "company": "DevelGuru",
+      "location": "Slovakia",
+      "url": "https://freehire.me/jobs/staff-senior-backend-engineer-node-js-typescript-develguru-a7g5rzmi",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 83.5,
+      "rank_verdict": "Strong Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Direct iGaming/sports-betting domain match, mirroring his current TrueIgTech role exactly",
+        "Visa sponsorship for relocation to Slovakia explicitly offered ('vrátane sponzorovania víz')",
+        "Staff/Senior title with seniority 'measured by technical decisions, not years' directly supports his Staff/Principal IC career track"
+      ],
+      "gaps": [
+        "Fully-remote option is Slovakia-only ('odkiaľkoľvek zo Slovenska'); working from India would require actual relocation despite the sponsorship offer",
+        "No explicit PTO/benefits detail beyond salary (€6,000+/month gross) and annual bonus",
+        "AI/LLM experience listed only as a 'nice to have', not a core requirement, despite his AI-first strength"
+      ]
+    },
+    "https://freehire.me/jobs/senior-backend-engineer-typescript-node-js-framna-2xev3qrg": {
+      "title": "Senior Backend Engineer (TypeScript + Node.js)",
+      "company": "Framna",
+      "location": "Gdańsk, Poland",
+      "url": "https://freehire.me/jobs/senior-backend-engineer-typescript-node-js-framna-2xev3qrg",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 68.4,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Strong NestJS/Node.js/TypeScript requirement directly matches primary stack",
+        "Culture described as trust/ownership-based with mentoring, flexible hours, and 1:1s",
+        "Real-time, high-scale biometric platform (millions of transactions) fits scale/concurrency interests"
+      ],
+      "gaps": [
+        "Requires 6-8+ years commercial backend experience vs Hokam's ~3 years - meaningful seniority gap",
+        "Hybrid role based in Gdańsk, Poland; posting is silent on citizenship/visa sponsorship - unverified",
+        "Domain is biometric authentication, not his iGaming/fintech/crypto background (transferable but not direct)"
+      ]
+    },
+    "https://freehire.me/jobs/backend-developer-node-js-postgresql-typescript-dancify-2oqhdtrw": {
+      "title": "Backend Developer (Node.js / PostgreSQL / TypeScript)",
+      "company": "Dancify",
+      "location": "The Hague, Netherlands",
+      "url": "https://freehire.me/jobs/backend-developer-node-js-postgresql-typescript-dancify-2oqhdtrw",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 46.8,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Stack listed (Node.js, PostgreSQL, TypeScript) directly matches primary skills"
+      ],
+      "gaps": [
+        "Full job description, requirements, and culture/benefits are not accessible (page is a thin teaser behind sign-in) - cannot verify seniority, domain, or actual duties",
+        "Compensation listed as equity only (1.0-1.25%), no salary disclosed, suggesting an early-stage startup",
+        "No eligibility/visa/remote-policy language found - unverified"
+      ]
+    },
+    "https://freehire.me/jobs/backend-engineer-node-js-typescript-scalable-systems-grcperfect-yqu643fz": {
+      "title": "Backend Engineer — Node.js/TypeScript, Scalable Systems",
+      "company": "GRCPerfect",
+      "location": "Netherlands",
+      "url": "https://freehire.me/jobs/backend-engineer-node-js-typescript-scalable-systems-grcperfect-yqu643fz",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 45.0,
+      "rank_verdict": "Moderate Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Node.js/TypeScript are explicitly listed skills for the role",
+        "Posting emphasizes performance, scalability and reliability, aligning with scale/concurrency interests"
+      ],
+      "gaps": [
+        "Role appears to center on a Java-based environment (Java/Scala listed alongside Node/TS) - primary stack may not be Node/TS",
+        "Description is thin and cuts off mid-sentence; no domain, seniority, or culture detail beyond generic buzzwords",
+        "No remote/location policy or eligibility/visa language stated - unverified"
+      ]
+    },
+    "https://freehire.me/jobs/backend-senior-node-js-typescript-integraciones-serverless-100-remoto-codafish-iberia-sl-nth4vc74": {
+      "title": "Backend sénior Node.js / TypeScript, integraciones serverless (100% remoto)",
+      "company": "codafish Iberia, SL",
+      "location": "Madrid, Spain (Remote)",
+      "url": "https://freehire.me/jobs/backend-senior-node-js-typescript-integraciones-serverless-100-remoto-codafish-iberia-sl-nth4vc74",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 0.0,
+      "rank_verdict": "Poor Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [],
+      "gaps": [
+        "Eligibility gate failure: posting explicitly requires 'Residir en España y poder trabajar ya legalmente en el país' (live in Spain and already be legally able to work there) - Hokam has no pre-existing work authorization outside India and no sponsorship is mentioned"
+      ]
+    },
+    "https://freehire.me/jobs/backend-developer-node-js-typescript-aws-serverless-chennai-skaas-skills-as-a-service-etzg2cwn": {
+      "title": "Backend Developer (Node.js / TypeScript / AWS Serverless) (Chennai)",
+      "company": "SKaaS - Skills as a Service",
+      "location": "Chennai, India",
+      "url": "https://freehire.me/jobs/backend-developer-node-js-typescript-aws-serverless-chennai-skaas-skills-as-a-service-etzg2cwn",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 67.4,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Strong direct match on Node.js/TypeScript, AWS serverless (Lambda, SQS, SNS, DynamoDB) and idempotency/retry design - mirrors payment-stack work at TrueIgTech",
+        "Subscription billing and payment-gateway integration directly matches fintech/payments domain strength",
+        "Onsite/hybrid in India (Chennai) - acceptable per relocation-within-India preference"
+      ],
+      "gaps": [
+        "Requires 10+ years of experience vs Hokam's ~3 years - significant seniority gap",
+        "No culture, PTO, or compensation information disclosed",
+        "Work mode listed only as 'remote or hybrid depending on requirement' - lacks specificity"
+      ]
+    },
+    "https://freehire.me/jobs/backend-developer-node-js-typescript-aws-serverless-skaas-skills-as-a-service-aiatufmx": {
+      "title": "Backend Developer (Node.js / TypeScript / AWS Serverless)",
+      "company": "SKaaS - Skills as a Service",
+      "location": "Chennai, India",
+      "url": "https://freehire.me/jobs/backend-developer-node-js-typescript-aws-serverless-skaas-skills-as-a-service-aiatufmx",
+      "first_seen": "2026-12-01",
+      "fit": "high",
+      "status": "ranked",
+      "portal": "freehire-search",
+      "rank_score": 67.4,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Strong direct match on Node.js/TypeScript, AWS serverless and retry/idempotency/batch design - mirrors TrueIgTech payment-stack work",
+        "Explicitly listed as FinTech domain with subscription billing/payment integrations - matches target sector and payments experience",
+        "Onsite/hybrid in India (Chennai) - acceptable per relocation-within-India preference"
+      ],
+      "gaps": [
+        "Requires 10+ years of experience vs Hokam's ~3 years - significant seniority gap",
+        "Appears to be a duplicate/near-identical listing of the other SKaaS Chennai posting",
+        "Work mode listed only as 'Remote / Hybrid (Based on requirement)' - lacks specificity; no PTO or benefits mentioned"
+      ]
+    },
+    "https://www.jobindex.dk/jobannonce/h1720843": {
+      "title": "Senior Backend Udvikler",
+      "company": "Gjensidige",
+      "location": "København SV, Denmark",
+      "url": "https://www.jobindex.dk/jobannonce/h1720843",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "jobindex-search",
+      "deadline": "2026-12-11",
+      "rank_score": 35.0,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "High-trust culture with real influence, flexibility, and strong internal learning/career-development programs",
+        "Partial remote work available by agreement",
+        "Explicit focus on taking AI-model integrations from prototype to production"
+      ],
+      "gaps": [
+        "Core requirement is backend development in Java or Kotlin, not Node.js/TypeScript - a primary-stack mismatch",
+        "Domain is insurance claims handling, unrelated to his iGaming/fintech/crypto/real-time-systems background",
+        "No eligibility/visa/citizenship language in the posting - unverified; role is Copenhagen-based with only 'possible' remote work"
+      ]
+    },
+    "https://www.jobindex.dk/jobannonce/r14125662": {
+      "title": "Lead Backend Engineer",
+      "company": "KeyAffiliates.com",
+      "location": "København, Denmark",
+      "url": "https://www.jobindex.dk/jobannonce/r14125662",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "jobindex-search",
+      "deadline": "2027-01-25",
+      "rank_score": 74.6,
+      "rank_verdict": "Good Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "Role is explicitly in iGaming (affiliate network for gambling operators) with 'iGaming or payments' as a nice-to-have - directly matches TrueIgTech domain experience",
+        "Greenfield backend rebuild with freedom to choose the stack (TypeScript/Node explicitly cited), architecture ownership, and migrating a live system - mirrors his game-automation rebuild and payment-stack build work",
+        "Small, flat team with daily AI coding tool use and strong autonomy/ownership culture matches behavioral thriving conditions"
+      ],
+      "gaps": [
+        "Title is 'Lead Backend Engineer' - unclear whether this implies people-management responsibilities, against his current IC-track preference",
+        "No remote/hybrid policy stated (office in Herlev, Copenhagen); no eligibility/citizenship/visa-sponsorship language - unverified",
+        "PTO/vacation policy not mentioned; posting's own metadata lists employment type as 'Volunteer' despite stating a DKK 55,000-65,000/month salary, an inconsistency worth confirming"
+      ]
+    },
+    "https://jobdanmark.dk/job/senior-software-engineer": {
+      "title": "Senior Software Engineer",
+      "company": "Asgaard Recruitment ApS",
+      "location": "Nørresundby, Denmark",
+      "url": "https://jobdanmark.dk/job/senior-software-engineer",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "ranked",
+      "portal": "jobdanmark-search",
+      "deadline": "2027-01-18",
+      "rank_score": 41.0,
+      "rank_verdict": "Weak Fit",
+      "rank_date": "2026-12-01",
+      "strengths": [
+        "AI-first/agentic development angle (building AI agents, LLM/RAG/MCP exposure) aligns with Hokam's AI-first dev skillset (Claude Code/Codex)",
+        "Flexible working hours and remote work possible by agreement with the team",
+        "Values production ownership and specification-first engineering, which fits his end-to-end ownership strength"
+      ],
+      "gaps": [
+        "Core stack and seniority bar are generic (5+ yrs, 'relevant higher education degree', architecture/integrations) with no mention of Node.js/NestJS/TypeScript or any JS backend stack - tech stack match unverified from posting",
+        "Role is AI-agent/automation engineering for internal business processes, not fintech/iGaming/payments/real-time systems - domain is an adjacent/general SaaS-type fit at best",
+        "Onsite in Nørresundby, Denmark with remote only 'by agreement with team' (hybrid, not clearly remote) and no visa sponsorship language found - visa sponsorship unverified",
+        "No PTO/vacation terms mentioned in posting"
+      ]
+    },
+    "https://jobnet.dk/job/e8b71bee-24f4-4332-92ba-efae255186ad": {
+      "title": "Backend Tech Lead",
+      "company": "Lattec",
+      "location": "Denmark",
+      "url": "https://jobnet.dk/job/e8b71bee-24f4-4332-92ba-efae255186ad",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "expired",
+      "portal": "jobnet-search",
+      "deadline": "2027-03-01",
+      "rank_date": "2026-12-01"
+    },
+    "https://jobnet.dk/job/392c44e8-a8a1-4a23-90c3-515f1e351290": {
+      "title": "Senior Backend Software Engineer",
+      "company": "Trackunit",
+      "location": "Denmark (Aarhus)",
+      "url": "https://jobnet.dk/job/392c44e8-a8a1-4a23-90c3-515f1e351290",
+      "first_seen": "2026-12-01",
+      "fit": "medium",
+      "status": "expired",
+      "portal": "jobnet-search",
+      "deadline": "2027-02-28",
+      "rank_date": "2026-12-01"
     }
   }
 }
