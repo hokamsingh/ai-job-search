@@ -8717,6 +8717,776 @@
       ],
       "rank_location": "FLAG",
       "rank_deadline": "2026-12-16"
+    },
+    "https://www.adzuna.com.au/details/5990921968?utm_medium=api&utm_source=aa2b179f": {
+      "title": "Fintech Backend Engineering Leader | Build at Scale",
+      "company": "Agoda Company Pte. Ltd.",
+      "location": "Perth CBD, Perth",
+      "url": "https://www.adzuna.com.au/details/5990921968?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://www.adzuna.com.au/details/5991155709?utm_medium=api&utm_source=aa2b179f": {
+      "title": "Backend Engineer – Node.js / NestJS",
+      "company": "The HR Ally",
+      "location": "Sydney, Sydney Region",
+      "url": "https://www.adzuna.com.au/details/5991155709?utm_medium=api&utm_source=aa2b179f",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "freehire-search"
+    },
+    "https://jobdanmark.dk/job/ai-software-developer": {
+      "title": "AI Software Developer",
+      "company": null,
+      "location": null,
+      "url": "https://jobdanmark.dk/job/ai-software-developer",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "jobdanmark-search"
+    },
+    "https://in.linkedin.com/jobs/view/backend-developer-nodejs-3-5-years-xp-at-klip-4493419312": {
+      "title": "Backend Developer (NodeJS, 3-5 years XP)",
+      "company": "KLIP",
+      "location": "Mumbai, Maharashtra, India",
+      "url": "https://in.linkedin.com/jobs/view/backend-developer-nodejs-3-5-years-xp-at-klip-4493419312",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/senior-software-developer-node-js-at-rebel-foods-4496749183": {
+      "title": "Senior Software Developer - Node.Js",
+      "company": "Rebel Foods",
+      "location": "Mumbai Metropolitan Region",
+      "url": "https://in.linkedin.com/jobs/view/senior-software-developer-node-js-at-rebel-foods-4496749183",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://gr.linkedin.com/jobs/view/senior-back-end-developer-nodejs-%40-thessaloniki-patra-ioannina-crete-at-deloitte-4486760307": {
+      "title": "Senior Back-End Developer (NodeJS) @ Thessaloniki, Patra, Ioannina & Crete (posted identically across 4 Greek cities: Thessaloniki, Patra, Ioannina, Crete)",
+      "company": "Deloitte",
+      "location": "Patras, Western Greece, Greece",
+      "url": "https://gr.linkedin.com/jobs/view/senior-back-end-developer-nodejs-%40-thessaloniki-patra-ioannina-crete-at-deloitte-4486760307",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/nodejs-lead-i-software-engineering-at-ust-4488545103": {
+      "title": "NodeJS Lead I - Software Engineering",
+      "company": "UST",
+      "location": "Chennai, Tamil Nadu, India",
+      "url": "https://in.linkedin.com/jobs/view/nodejs-lead-i-software-engineering-at-ust-4488545103",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/senior-node-js-backend-engineer-at-enterprise-bot-4496428715": {
+      "title": "Senior Node.js Backend Engineer",
+      "company": "Enterprise Bot",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/senior-node-js-backend-engineer-at-enterprise-bot-4496428715",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://pl.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-remote-within-europe-at-fyul-4498294763": {
+      "title": "Senior Back-end Engineer - Typescript/NodeJS (remote within Europe)",
+      "company": "FYUL",
+      "location": "Poland",
+      "url": "https://pl.linkedin.com/jobs/view/senior-back-end-engineer-typescript-nodejs-remote-within-europe-at-fyul-4498294763",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://fr.linkedin.com/jobs/view/senior-backend-engineer-at-urban-linker-4494920340": {
+      "title": "Senior Backend Engineer",
+      "company": "URBAN LINKER",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/senior-backend-engineer-at-urban-linker-4494920340",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://lt.linkedin.com/jobs/view/backend-developer-senior-mid-at-obdeleven-4498156310": {
+      "title": "Backend Developer (Senior/Mid) (posted identically in 2 Lithuanian cities: Vilnius, Kaunas)",
+      "company": "OBDeleven",
+      "location": "Vilnius, Vilniaus, Lithuania",
+      "url": "https://lt.linkedin.com/jobs/view/backend-developer-senior-mid-at-obdeleven-4498156310",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://il.linkedin.com/jobs/view/senior-backend-engineer-core-platform-at-bond-sports-4494395228": {
+      "title": "Senior Backend Engineer, Core Platform",
+      "company": "Bond Sports",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "url": "https://il.linkedin.com/jobs/view/senior-backend-engineer-core-platform-at-bond-sports-4494395228",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://au.linkedin.com/jobs/view/backend-engineer-node-js-nestjs-at-kaizen-global-technologies-4496997168": {
+      "title": "Backend Engineer (Node.js / NestJS)",
+      "company": "Kaizen Global Technologies",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://au.linkedin.com/jobs/view/backend-engineer-node-js-nestjs-at-kaizen-global-technologies-4496997168",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://au.linkedin.com/jobs/view/backend-engineer-at-kaizen-global-technologies-4496999429": {
+      "title": "Backend Engineer",
+      "company": "Kaizen Global Technologies",
+      "location": "Sydney, New South Wales, Australia",
+      "url": "https://au.linkedin.com/jobs/view/backend-engineer-at-kaizen-global-technologies-4496999429",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/sde-2-backend-at-baazi-games-4497196607": {
+      "title": "SDE-2 (Backend)",
+      "company": "Baazi Games",
+      "location": "Delhi, India",
+      "url": "https://in.linkedin.com/jobs/view/sde-2-backend-at-baazi-games-4497196607",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://fr.linkedin.com/jobs/view/lead-d%C3%A9veloppeur-backend-node-js-nestjs-%E2%80%93-microservices-h-f-at-citech-4493413091": {
+      "title": "Lead Développeur Backend Node.js / NestJS – Microservices (H/F)",
+      "company": "CITECH",
+      "location": "Évry, Île-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/lead-d%C3%A9veloppeur-backend-node-js-nestjs-%E2%80%93-microservices-h-f-at-citech-4493413091",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/lead-backend-engineer-at-itrade-innovations-stem-4497812936": {
+      "title": "Lead Backend Engineer",
+      "company": "ITRADE Innovations | STEM",
+      "location": "Miami, FL",
+      "url": "https://www.linkedin.com/jobs/view/lead-backend-engineer-at-itrade-innovations-stem-4497812936",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-node-js-typescript-apigee-at-cognizant-4496934548": {
+      "title": "Senior Software Engineer – Node.js, TypeScript & Apigee",
+      "company": "Cognizant",
+      "location": "Norfolk, VA",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-node-js-typescript-apigee-at-cognizant-4496934548",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/staff-backend-engineer-foundations-at-quo-4488082704": {
+      "title": "Staff Backend Engineer, Foundations",
+      "company": "Quo",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/staff-backend-engineer-foundations-at-quo-4488082704",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-node-js-apigee-agentic-ai-at-cognizant-4496931614": {
+      "title": "Senior Full-Stack Engineer (Node.js, Apigee & Agentic AI)",
+      "company": "Cognizant",
+      "location": "Norfolk, VA",
+      "url": "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-node-js-apigee-agentic-ai-at-cognizant-4496931614",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/sr-software-engineer-hybrid-newark-nj-nyc-or-edgewood-ny-at-broadridge-4466327745": {
+      "title": "Sr Software Engineer (Hybrid - Newark, NJ, NYC or Edgewood, NY)",
+      "company": "Broadridge",
+      "location": "Newark, NJ",
+      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-hybrid-newark-nj-nyc-or-edgewood-ny-at-broadridge-4466327745",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/staff-software-engineer-backend-at-lvt-liveview-technologies-4497898821": {
+      "title": "Staff Software Engineer - Backend (posted identically in American Fork, UT and Bellevue, WA)",
+      "company": "LVT (LiveView Technologies)",
+      "location": "American Fork, UT",
+      "url": "https://www.linkedin.com/jobs/view/staff-software-engineer-backend-at-lvt-liveview-technologies-4497898821",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/backend-software-engineer-typescript-node-js-at-jobot-4494813821": {
+      "title": "Backend Software Engineer, TypeScript / Node.js",
+      "company": "Jobot",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/backend-software-engineer-typescript-node-js-at-jobot-4494813821",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://ch.linkedin.com/jobs/view/senior-software-engineer-core-banking-80-100%25-at-sygnum-bank-4498147960": {
+      "title": "Senior Software Engineer, Core Banking (80-100%)",
+      "company": "Sygnum Bank",
+      "location": "Zurich, Switzerland",
+      "url": "https://ch.linkedin.com/jobs/view/senior-software-engineer-core-banking-80-100%25-at-sygnum-bank-4498147960",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://hk.linkedin.com/jobs/view/senior-java-backend-engineer-%E2%80%94-asset-earn-at-okx-4441178205": {
+      "title": "Senior Java Backend Engineer — Asset & Earn",
+      "company": "OKX",
+      "location": "Hong Kong, Hong Kong SAR",
+      "url": "https://hk.linkedin.com/jobs/view/senior-java-backend-engineer-%E2%80%94-asset-earn-at-okx-4441178205",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://nl.linkedin.com/jobs/view/senior-backend-engineer-securities-trading-at-bitvavo-4483111539": {
+      "title": "Senior Backend Engineer - Securities Trading",
+      "company": "Bitvavo",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "url": "https://nl.linkedin.com/jobs/view/senior-backend-engineer-securities-trading-at-bitvavo-4483111539",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://se.linkedin.com/jobs/view/senior-java-developer-at-qred-4462512552": {
+      "title": "Senior Java Developer",
+      "company": "Qred",
+      "location": "Stockholm, Stockholm County, Sweden",
+      "url": "https://se.linkedin.com/jobs/view/senior-java-developer-at-qred-4462512552",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://dk.linkedin.com/jobs/view/software-engineer-transactions-at-flatpay-4494130261": {
+      "title": "Software Engineer, Transactions",
+      "company": "Flatpay",
+      "location": "Herlev, Capital Region of Denmark, Denmark",
+      "url": "https://dk.linkedin.com/jobs/view/software-engineer-transactions-at-flatpay-4494130261",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://it.linkedin.com/jobs/view/senior-backend-software-engineer-consumer-growth-at-satispay-4439985917": {
+      "title": "Senior Backend Software Engineer - Consumer Growth",
+      "company": "Satispay",
+      "location": "Milan, Lombardy, Italy",
+      "url": "https://it.linkedin.com/jobs/view/senior-backend-software-engineer-consumer-growth-at-satispay-4439985917",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://ca.linkedin.com/jobs/view/senior-backend-engineer-at-venn-4496319023": {
+      "title": "Senior Backend Engineer",
+      "company": "Venn",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-backend-engineer-at-venn-4496319023",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://ca.linkedin.com/jobs/view/software-engineer-global-payments-technology-backend-java-developer-at-scotiabank-4442688549": {
+      "title": "Software Engineer, Global Payments Technology (Backend Java Developer)",
+      "company": "Scotiabank",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/software-engineer-global-payments-technology-backend-java-developer-at-scotiabank-4442688549",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://se.linkedin.com/jobs/view/software-engineer-java-at-mynt-4494607180": {
+      "title": "Software Engineer - Java",
+      "company": "Mynt",
+      "location": "Stockholm, Stockholm County, Sweden",
+      "url": "https://se.linkedin.com/jobs/view/software-engineer-java-at-mynt-4494607180",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://be.linkedin.com/jobs/view/backend-engineer-sports-betting-ghent-belgium-at-gaming1-4488710563": {
+      "title": "BACKEND ENGINEER - SPORTS BETTING (GHENT - BELGIUM) (posted identically in Ghent, Belgium and Lisbon, Portugal)",
+      "company": "GAMING1",
+      "location": "Ghent Metropolitan Area",
+      "url": "https://be.linkedin.com/jobs/view/backend-engineer-sports-betting-ghent-belgium-at-gaming1-4488710563",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://cy.linkedin.com/jobs/view/senior-backend-engineer-sportsbook-%2B-casino-remote-igaming-at-vyking-4496366169": {
+      "title": "Senior Backend Engineer - Sportsbook + Casino | Remote | iGaming",
+      "company": "Vyking",
+      "location": "Cyprus",
+      "url": "https://cy.linkedin.com/jobs/view/senior-backend-engineer-sportsbook-%2B-casino-remote-igaming-at-vyking-4496366169",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://pt.linkedin.com/jobs/view/senior-backend-engineer-go-at-block-labs-4324411000": {
+      "title": "Senior Backend Engineer (Go) (posted across 3 LinkedIn country domains: PT, BY, BR; location text on the BY/BR copies is garbled)",
+      "company": "Block Labs",
+      "location": "Lisbon, Lisbon, Portugal",
+      "url": "https://pt.linkedin.com/jobs/view/senior-backend-engineer-go-at-block-labs-4324411000",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/senior-back-end-engineer-ruby-on-rails-go-at-prizepicks-4427188083": {
+      "title": "Senior Back End Engineer (Ruby on Rails & GO)",
+      "company": "PrizePicks",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/senior-back-end-engineer-ruby-on-rails-go-at-prizepicks-4427188083",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-back-end-senior-h-f-%E2%80%93-syst%C3%A8mes-distribu%C3%A9s-paris-75-at-mindrh-formation-4496550430": {
+      "title": "Développeur Back-End Senior H/F – Systèmes Distribués | Paris(75)",
+      "company": "MindRH Formation",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-back-end-senior-h-f-%E2%80%93-syst%C3%A8mes-distribu%C3%A9s-paris-75-at-mindrh-formation-4496550430",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-blaze-talent-4493914406": {
+      "title": "Senior Backend Engineer",
+      "company": "Blaze Talent",
+      "location": "United States",
+      "url": "https://www.linkedin.com/jobs/view/senior-backend-engineer-at-blaze-talent-4493914406",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://ca.linkedin.com/jobs/view/back-end-developer-at-bet99-4413583678": {
+      "title": "Back End Developer",
+      "company": "BET99",
+      "location": "Canada",
+      "url": "https://ca.linkedin.com/jobs/view/back-end-developer-at-bet99-4413583678",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://tw.linkedin.com/jobs/view/software-engineer-ii-blockchain-at-circle-4453029474": {
+      "title": "Software Engineer II - Blockchain",
+      "company": "Circle",
+      "location": "Taipei, Taipei City, Taiwan",
+      "url": "https://tw.linkedin.com/jobs/view/software-engineer-ii-blockchain-at-circle-4453029474",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-at-circle-4351127032": {
+      "title": "Senior Software Engineer",
+      "company": "Circle",
+      "location": "Salt Lake City Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-circle-4351127032",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/software-engineer-privy-at-stripe-4487255137": {
+      "title": "Software Engineer, Privy",
+      "company": "Stripe",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-privy-at-stripe-4487255137",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://br.linkedin.com/jobs/view/backend-engineer-ledger-at-cloudwalk-inc-4497033885": {
+      "title": "Backend Engineer Ledger",
+      "company": "CloudWalk, Inc.",
+      "location": "São Paulo, São Paulo, Brazil",
+      "url": "https://br.linkedin.com/jobs/view/backend-engineer-ledger-at-cloudwalk-inc-4497033885",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://ca.linkedin.com/jobs/view/senior-software-engineer-backend-consumer-growth-foundations-at-coinbase-4446377089": {
+      "title": "Senior Software Engineer, Backend (Consumer - Growth Foundations)",
+      "company": "Coinbase",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-software-engineer-backend-consumer-growth-foundations-at-coinbase-4446377089",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://it.linkedin.com/jobs/view/backend-developer-at-blox-space-4495282604": {
+      "title": "Backend Developer",
+      "company": "Blox Space",
+      "location": "Metropolitan City of Turin, Piedmont, Italy",
+      "url": "https://it.linkedin.com/jobs/view/backend-developer-at-blox-space-4495282604",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-platform-backend-at-sentilink-4459898569": {
+      "title": "Senior Software Engineer, Platform/Backend",
+      "company": "SentiLink",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-platform-backend-at-sentilink-4459898569",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://ie.linkedin.com/jobs/view/software-engineer-iii-cloud-dublin-hybrid-at-crowdstrike-4496451881": {
+      "title": "Software Engineer III, Cloud (Dublin, Hybrid)",
+      "company": "CrowdStrike",
+      "location": "Greater Dublin",
+      "url": "https://ie.linkedin.com/jobs/view/software-engineer-iii-cloud-dublin-hybrid-at-crowdstrike-4496451881",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://uk.linkedin.com/jobs/view/sr-software-engineer-at-meltwater-4497321578": {
+      "title": "Sr. Software Engineer",
+      "company": "Meltwater",
+      "location": "Greater London, England, United Kingdom",
+      "url": "https://uk.linkedin.com/jobs/view/sr-software-engineer-at-meltwater-4497321578",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-middleware-at-extrahop-4476918015": {
+      "title": "Senior Software Engineer | Middleware",
+      "company": "ExtraHop",
+      "location": "Seattle, WA",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-middleware-at-extrahop-4476918015",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/software-engineer-ii-at-compass-4450682951": {
+      "title": "Software Engineer II",
+      "company": "Compass",
+      "location": "Aventura, FL",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-ii-at-compass-4450682951",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-distributed-systems-%E2%80%94-ai-agent-security-and-control-elara-at-omnissa-4489840204": {
+      "title": "Senior Software Engineer, Backend / Distributed Systems — AI Agent Security and Control (Elara)",
+      "company": "Omnissa",
+      "location": "Atlanta, GA",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-distributed-systems-%E2%80%94-ai-agent-security-and-control-elara-at-omnissa-4489840204",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://ca.linkedin.com/jobs/view/senior-software-engineer-atlas-agent-engine-at-mongodb-4489183790": {
+      "title": "Senior Software Engineer, Atlas Agent Engine",
+      "company": "MongoDB",
+      "location": "Manitoba, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-software-engineer-atlas-agent-engine-at-mongodb-4489183790",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-at-cloudbees-4498206126": {
+      "title": "Software Engineer",
+      "company": "Cloudbees",
+      "location": "Greater Chennai Area",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-cloudbees-4498206126",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://pt.linkedin.com/jobs/view/software-engineer-ii-backend-ai-copilot-at-zendesk-4496143125": {
+      "title": "Software Engineer II (Backend), AI Copilot",
+      "company": "Zendesk",
+      "location": "Portugal",
+      "url": "https://pt.linkedin.com/jobs/view/software-engineer-ii-backend-ai-copilot-at-zendesk-4496143125",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://mt.linkedin.com/jobs/view/backend-engineer-golang-at-pragmatike-4498182538": {
+      "title": "Backend Engineer (Golang)",
+      "company": "Pragmatike",
+      "location": "Malta",
+      "url": "https://mt.linkedin.com/jobs/view/backend-engineer-golang-at-pragmatike-4498182538",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/back-end-developer-at-mse-technology-4497513599": {
+      "title": "Back End Developer",
+      "company": "MSE Technology",
+      "location": "Chandigarh, India",
+      "url": "https://in.linkedin.com/jobs/view/back-end-developer-at-mse-technology-4497513599",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-engineer-node-js-nestjs-react-typescript-saas-at-script-assist-4493840326": {
+      "title": "Full Stack Engineer - Node.js, NestJS, React, TypeScript | SaaS",
+      "company": "Script Assist",
+      "location": "Ahmedabad, Gujarat, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-node-js-nestjs-react-typescript-saas-at-script-assist-4493840326",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://id.linkedin.com/jobs/view/fullstack-engineer-at-baskit-4497089575": {
+      "title": "Fullstack Engineer",
+      "company": "Baskit",
+      "location": "South Tangerang City, Banten, Indonesia",
+      "url": "https://id.linkedin.com/jobs/view/fullstack-engineer-at-baskit-4497089575",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://hk.linkedin.com/jobs/view/full-stack-developer-nest-js-next-js-react-js-at-lane-crawford-4497506186": {
+      "title": "Full Stack Developer (Nest JS / Next JS / React JS)",
+      "company": "Lane Crawford",
+      "location": "Southern District, Hong Kong SAR",
+      "url": "https://hk.linkedin.com/jobs/view/full-stack-developer-nest-js-next-js-react-js-at-lane-crawford-4497506186",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://ca.linkedin.com/jobs/view/senior-full-stack-engineer-typescript-at-cortexa-4495839713": {
+      "title": "Senior Full-Stack Engineer (TypeScript)",
+      "company": "Cortexa",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://ca.linkedin.com/jobs/view/senior-full-stack-engineer-typescript-at-cortexa-4495839713",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-engineer-at-mai-labs-4494912256": {
+      "title": "Full Stack Engineer",
+      "company": "MAI Labs",
+      "location": "Noida, Uttar Pradesh, India",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-mai-labs-4494912256",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://se.linkedin.com/jobs/view/fullstack-developer-at-storykit-4494109373": {
+      "title": "Fullstack Developer",
+      "company": "Storykit",
+      "location": "Stockholm, Stockholm County, Sweden",
+      "url": "https://se.linkedin.com/jobs/view/fullstack-developer-at-storykit-4494109373",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineer-ii-fullstack-at-7-eleven-global-solution-center-%E2%80%93-india-4493481860": {
+      "title": "Software Engineer II - Fullstack (duplicate listing posted twice)",
+      "company": "7-Eleven Global Solution Center – India",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-fullstack-at-7-eleven-global-solution-center-%E2%80%93-india-4493481860",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://au.linkedin.com/jobs/view/senior-backend-typescript-engineer-at-codi-recruitment-4496265285": {
+      "title": "Senior Backend TypeScript Engineer",
+      "company": "Codi Recruitment",
+      "location": "Melbourne, Victoria, Australia",
+      "url": "https://au.linkedin.com/jobs/view/senior-backend-typescript-engineer-at-codi-recruitment-4496265285",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://bo.linkedin.com/jobs/view/principal-software-engineer-node-js-aws-remote-work-ref%23311633-at-bairesdev-4497039425": {
+      "title": "Principal Software Engineer (Node.js, AWS) - Remote Work | REF#311633",
+      "company": "BairesDev",
+      "location": "Bolivia",
+      "url": "https://bo.linkedin.com/jobs/view/principal-software-engineer-node-js-aws-remote-work-ref%23311633-at-bairesdev-4497039425",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://au.linkedin.com/jobs/view/staff-software-engineer-at-ooh%21-4494100644": {
+      "title": "Staff Software Engineer",
+      "company": "oOh!",
+      "location": "North Sydney, New South Wales, Australia",
+      "url": "https://au.linkedin.com/jobs/view/staff-software-engineer-at-ooh%21-4494100644",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://fr.linkedin.com/jobs/view/senior-backend-engineer-node-js-aws-serverless-at-l-atelier-4496260311": {
+      "title": "Senior Backend Engineer - Node.js / AWS Serverless",
+      "company": "L'Atelier",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/senior-backend-engineer-node-js-aws-serverless-at-l-atelier-4496260311",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://sk.linkedin.com/jobs/view/staff-software-engineer-%E2%80%93-node-js-at-shaw-daniels-solutions-4492611658": {
+      "title": "Staff Software Engineer – Node.js",
+      "company": "Shaw Daniels Solutions",
+      "location": "Bratislava, Slovakia",
+      "url": "https://sk.linkedin.com/jobs/view/staff-software-engineer-%E2%80%93-node-js-at-shaw-daniels-solutions-4492611658",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "linkedin-search"
+    },
+    "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202": {
+      "title": "Senior Software Developer",
+      "company": "Loopio Inc.",
+      "location": "Toronto",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "remoteok-search"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Backend Engineer, Source Code: Repository Services (Ruby) (duplicate listing posted twice)",
+      "company": "GitLab",
+      "location": null,
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "weworkremotely-search"
+    },
+    "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Senior Backend Engineer, Compliance Engineering",
+      "company": "Reddit",
+      "location": null,
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-compliance-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "weworkremotely-search"
+    },
+    "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs": {
+      "title": "QA Analyst, Keeper App (Backend & Platform)",
+      "company": "Keeper Security",
+      "location": null,
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "weworkremotely-search"
+    },
+    "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+      "company": "GitLab",
+      "location": null,
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "weworkremotely-search"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Staff Software Engineer, Backend Engineering",
+      "company": "Maven Clinic",
+      "location": null,
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-backend-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "weworkremotely-search"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Senior Software Engineer, Backend Engineering",
+      "company": "Maven Clinic",
+      "location": null,
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-software-engineer-backend-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "first_seen": "2026-12-07",
+      "fit": "medium",
+      "status": "new",
+      "portal": "weworkremotely-search"
+    },
+    "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Senior Backend Software Engineer, Personal Loans",
+      "company": "Upstart",
+      "location": null,
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-backend-software-engineer-personal-loans?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "weworkremotely-search"
+    },
+    "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs": {
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "company": "Stripe",
+      "location": null,
+      "url": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "first_seen": "2026-12-07",
+      "fit": "high",
+      "status": "new",
+      "portal": "weworkremotely-search"
     }
   }
 }
